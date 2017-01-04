@@ -8,7 +8,7 @@
 ##  Installer le script et les fichiers de configuration sur le serveur
                                                                   
 `cd /tmp`  
-`wget --no-check-certificate https://github.com/Patlol/Install-Handy-Web-Server-ruTorrent-/archive/master.zip`  
+`wget --no-check-certificate https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/archive/master.zip`  
 `unzip master.zip `  
 `cd Handy-Install-Web-Server-ruTorrent--master/`  
 `chmod 775 script.sh`
