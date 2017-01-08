@@ -1,0 +1,73 @@
+_La plus part des manips suivantes peuvent se faire lorsque le script ce met en pause en vous signalant un problème. Sans quitter le script, en ouvrant un deuxième terminal ssh._ cf. [Tips](https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/wiki/Tips#connexion-ssh-apr%C3%A8s-lex%C3%A9cution-du-script)
+
+Première chose à faire, remontez dans le terminal pour voir s'il n'y a pas des messages d'erreur.
+
+
+## Ne pas confondre `su` et `login`
+Une fois l'utilisateur créé avec le script il faut le relancer.
+Vous devez d'abord vous loguer avec cet utilisateur, puis lancer le script avec sudo.
+Changer d'utilisateur avec `su toto` et ce loguer avec `login toto` n'est pas la même chose.
+
+
+## Une erreur c'est produite durant l'installation des paquets.
+- Peut être du à l'indisponibilité d'une source, c'est momentané, réessayé plus tard.
+- Ou du au changement de nom des paquets (version). Je vous rappelle que ce script est prévu pour Debian 8 et Ubuntu 16. Les listes de paquets à installer sont centralisés au début du script, vous pouvez les modifier à vos risques et périls. 
+ 
+1. Dans une autre console, vérifier le nom des paquets en cause avec  
+`sudo aptitude search <nom partiel du paquet('php' pour 'php7.0-dev' par exemple)> | grep ^i`  
+pour trouver les noms correctes. _Pour cette recherche utiliser aptitude et non apt_
+2. Les installer manuellement avec `sudo apt-get install <nom correcte du paquet>`  
+Si cela ne fonctionne pas vérifier vos sources de repository sur le net.
+
+
+## Vérifier apache et php
+Apache et php sont vérifiés par le script. Mais ...  
+1. Apache : Une page test est déposée à l'installation d'apache, vérifier quelle existe  
+`http://nomdedomaine ou IP`
+Si rien ne s'affiche le problème est trop vaste pour être traité ici qWant et les forums sont vos amis.  
+Vous pouvez commencez par les réinstaller manuellement, vérifier qu'il n'y a pas de messages d'erreur avec :
+`sudo apt-get update`  
+`sudo apt-get install apache2 apache2-utils libapache2-mod-php5`  
+2. php :  
+`sudo echo "<?php phpinfo(); ?>" >/var/www/html/info.php`  
+`http://nomdedomaine ou IP/info.php`  
+Commencez par les réinstaller manuellement, vérifier qu'il n'y a pas de messages d'erreur avec :   
+`sudo apt-get update`  
+`sudo apt-get install php5 php5-cli php5-dev php5-fpm php5-curl php5-geoip php5-mcrypt php5-xmlrpc`  
+Retirez ce fichier après utilisation par sécurité `sudo rm /var/www/html/info.php`
+
+
+## Il y a un problème avec rtorrent !!!
+* Soit rtorrent ne tourne pas parce qu’il c'est mal installé  
+`pgrep rtorrent` doit vous donner un id de processus.  
+Si pas de processus rtorrent, essayez de le lancer manuellement :   
+`rtorrent` Pour sortir de rtorrent 'Ctrl-q'  
+* Si rtorrent fonctionne manuellement, tester avec screen   
+`screen -v`  
+`su -l <nom utilisateur> -c 'screen -fn -dmS rtd nice -19 rtorrent`   
+puis `pgrep rtorrent`  
+* Si vous avez enfin un processus, c'est au niveau des fichiers gérant le daemon qu'est le problème :   
+`service rtorrentd start` vérifiez avec pgrep  
+Tenter votre chance avec un reboot, le daemon devrait fonctionner, vérifiez avec pgrep  
+* Si rien ne vas :-1: Vérifiez les fichiers ad hoc dans /etc : 
+1. /etc/init/rtorrent.conf ou /etc/init.d/rtorrentd.sh, vérifier leur présence, qu'ils sont bien en `rwxrwxr-x root:root` et que leur contenu est ok par fichier acompagnant le script.
+2. idem avec /home/<votre nom d'user>/.rtorrent.rc
+3. vérifier également la présence des liens symboliques dans les répertoires `/etc/rc6d rc5.d et rc4.d`
+4. Après ttes modif sur ces fichiers recharger la config avec   
+`systemctl daemon-reload`  
+et `service rtorrentd start` vérifiez avec pgrep  
+* Si rien de rien fonctionne ... réinstaller manuellement avec :  
+`sudo apt-get install xmlrpc-api-utils libtorrent14 rtorrent` pour debian  
+`sudo apt-get install xmlrpc-api-utils libtorrent19 rtorrent` pour ubuntu  
+et gardez un œil attentif sur les erreurs à l'installation.
+
+
+## Problème durant la sécurisation SSH
+Consultez journalctl :  
+`sudo journalctl -xe`  
+Tout ce passe dans le fichier `/etc/ssh/sshd_config` Le vérifiez avant de couper la connexion ssh.  
+`port '_port choisi_'`, `AllowUsers '_nom utilisateur_'` et  `PermitRootLogin '_yes|no_'`  
+Après correction  
+`sudo service ssh restart` et  
+`service ssh status`	
+**NE PAS REBOOTER, NE PAS COUPER votre connection SSH**	 avant d'avoir vérifié ce fichier.
