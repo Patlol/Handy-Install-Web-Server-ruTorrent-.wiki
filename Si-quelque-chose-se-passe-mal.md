@@ -1,4 +1,4 @@
-_La plus part des manips suivantes peuvent se faire lorsque le script ce met en pause en vous signalant un problème. Sans quitter le script, en ouvrant un deuxième terminal ssh._ cf. [Tips](https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/wiki/Tips#connexion-ssh-apr%C3%A8s-lex%C3%A9cution-du-script)
+_La plus part des manips suivantes peuvent se faire lorsque le script ce met en pause en vous signalant un problème. Sans quitter le script, en ouvrant un deuxième terminal ssh._ cf. [Tips](https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/wiki/Tips#deuxi%C3%A8me-connexion-ssh-durant-lex%C3%A9cution-du-script)
 
 Première chose à faire, remontez dans le terminal pour voir s'il n'y a pas des messages d'erreur.
 
