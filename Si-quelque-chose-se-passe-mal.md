@@ -38,10 +38,12 @@ Retirez ce fichier après utilisation par sécurité `sudo rm /var/www/html/info
 
 
 ## Il y a un problème avec rtorrent !!!
-* Soit rtorrent ne tourne pas parce qu’il c'est mal installé  
+* Vérifier que rtorrent est bien installé  
 `pgrep rtorrent` doit vous donner un id de processus.  
 Si pas de processus rtorrent, essayez de le lancer manuellement :   
 `rtorrent` Pour sortir de rtorrent 'Ctrl-q'  
+Si rtorrent ne se lance pas ... il est mal installer, l'installer manuellement, voir le dernier point de ce chapitre.
+
 * Si rtorrent fonctionne manuellement, tester avec screen   
 `screen -v`  
 `su -l <nom utilisateur> -c 'screen -fn -dmS rtd nice -19 rtorrent`   
@@ -66,7 +68,9 @@ et gardez un œil attentif sur les erreurs à l'installation.
 Consultez journalctl :  
 `sudo journalctl -xe`  
 Tout ce passe dans le fichier `/etc/ssh/sshd_config` Le vérifiez avant de couper la connexion ssh.  
-`port '_port choisi_'`, `AllowUsers '_nom utilisateur_'` et  `PermitRootLogin '_yes|no_'`  
+`port <port choisi>`, `AllowUsers <nom utilisateur>` et  `PermitRootLogin <yes|no>`  
+La configuration de départ est :
+`port `, ~~`AllowUsers <nom utilisateur>`~~ et  `PermitRootLogin <yes>`
 Après correction  
 `sudo service ssh restart` et  
 `service ssh status`	
