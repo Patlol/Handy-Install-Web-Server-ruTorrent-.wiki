@@ -19,5 +19,6 @@ _Installer git si nécessaire :
 Toujours sur _/tmp/Handy-Install-Web-Server-ruTorrent-/_  
 Avec root : `./script.sh`  
 _Le script se chargera de créer un utilisateur spécifique à la seedbox._  
+Durée du script : moins de 10 mn  
 
 Pensez à consulter les <a href="https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/wiki/Tips">Tips</a>
