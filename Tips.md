@@ -1,6 +1,6 @@
 ## Ce qu'il faut savoir ...
 
-### Connexion ssh
+### Connexion ssh avant l’exécution du script (et après si pas de sécurisation ssh)
 
 Votre hébergeur vous donne une IP, un utilisateur et un mot de passe  
 xx.xxx.xx.xxx  
@@ -23,7 +23,7 @@ sous Windows, sans doute possible avec PuTTY ...
 Permet de lancer l'utilitaire Midnight Commander après son installation par le script (première vague d'installation au début du script)  
 Avec cet utilitaire vous pourrez, en cas de problème, naviguer et entrer des commandes (CTRL-o) sur une deuxième console sans quitter le script.
 
-### Connexion ssh après l'exécution du script
+### Connexion ssh après l'exécution du script si ssh sécurisé
 Si vous avez accepté cette option, 
 par sécurité, root est interdit de connexion ssh et le port standard est remplacé par un port aléatoire dans la plage 20000-65535.  
 Cette modification ce fait en toute fin de script.
@@ -39,5 +39,5 @@ Hôte : IP
 Port : port indiqué  
 Protocole : SFTP-SSH File Transfer Protocol  
 Authentification : normale  
-Identifiant : utilisateur  
-Mot de passe : mot de passe de l'utilisateur  
+Identifiant : utilisateur/root _selon ssh sécurisé ou pas_  
+Mot de passe : mot de passe de l'utilisateur/root  
