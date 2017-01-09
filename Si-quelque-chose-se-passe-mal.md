@@ -42,10 +42,10 @@ Retirez ce fichier après utilisation par sécurité `sudo rm /var/www/html/info
 
 ## Il y a un problème avec rtorrent !!!
 * `ps aux | grep rtorrent`  
-doit vous donner 3 processus en mono-utilisateur, qui doivent ressembler à :  
-`Ss   14:22   0:00 SCREEN -fn -dmS rtd nice -19 rtorrent` le processus de screen  
-`SNsl+ 14:22   0:00 rtorrent` le processus rtorrent  
-`S+   14:25   0:00 grep --color=auto rtorrent` le processus du grep que vous venez de faire ;)  
+devrait vous donner 3 processus en mono-utilisateur, qui doivent ressembler à :  
+`Ss   14:22   0:00 SCREEN -fn -dmS rtd nice -19 rtorrent`  _le processus screen_   
+`SNsl+ 14:22   0:00 rtorrent`  _le processus rtorrent_   
+`S+   14:25   0:00 grep --color=auto rtorrent`  _le processus du grep que vous venez de faire ;)_   
 * Vérifier que rtorrent est bien installé  
 `pgrep rtorrent` doit vous donner un id de processus.  
 Si pas de processus rtorrent, essayez de le lancer manuellement :   
@@ -68,7 +68,7 @@ vérifier également la présence des liens symboliques dans les répertoires `/
 Après ttes modif sur ces fichiers recharger la config avec   
 `systemctl daemon-reload`  
 et `service rtorrentd restart` vérifiez avec pgrep  
-* Si rien de rien fonctionne ... réinstaller manuellement avec :  
+* Si rien de rien fonctionne :-1: :-1:  réinstaller manuellement avec :  
 `sudo apt-get install xmlrpc-api-utils libtorrent14 rtorrent` pour debian  
 `sudo apt-get install xmlrpc-api-utils libtorrent19 rtorrent` pour ubuntu  
 et gardez un œil attentif sur les erreurs à l'installation.
@@ -78,9 +78,12 @@ et gardez un œil attentif sur les erreurs à l'installation.
 Consultez journalctl :  
 `sudo journalctl -xe`  
 Tout ce passe dans le fichier `/etc/ssh/sshd_config` Le vérifiez avant de couper la connexion ssh.  
+Paramètres modifiés :  
 `port <port choisi>`, `AllowUsers <nom utilisateur>` et  `PermitRootLogin <yes|no>`  
-La configuration de départ est :
-`port `, ~~`AllowUsers <nom utilisateur>`~~ et  `PermitRootLogin <yes>`
+La configuration de départ est :  
+`port `  
+~~`AllowUsers <nom utilisateur>`~~  
+`PermitRootLogin <yes>`  
 Après correction  
 `sudo service ssh restart` et  
 `service ssh status`	
