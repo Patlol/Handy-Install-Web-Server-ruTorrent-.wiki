@@ -33,8 +33,11 @@ Vous pouvez commencez par les réinstaller manuellement, vérifier qu'il n'y a p
 `http://nomdedomaine ou IP/info.php`  
 Commencez par les réinstaller manuellement, vérifier qu'il n'y a pas de messages d'erreur avec :   
 `sudo apt-get update`  
+Pour Debian  
 `sudo apt-get install php5 php5-cli php5-dev php5-fpm php5-curl php5-geoip php5-mcrypt php5-xmlrpc`  
-Retirez ce fichier après utilisation par sécurité `sudo rm /var/www/html/info.php`
+Pour Ubuntu  
+`sudo apt-get install php7.0 php7.0-cli php7.0-dev php7.0-fpm php7.0-curl php-geoip php7.0-mcrypt php7.0-xmlrpc`  
+Retirez ce fichier après utilisation par sécurité `sudo rm /var/www/html/info.php`  
 
 
 ## Il y a un problème avec rtorrent !!!
