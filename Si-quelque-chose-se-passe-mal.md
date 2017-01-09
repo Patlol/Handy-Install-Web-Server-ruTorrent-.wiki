@@ -38,6 +38,11 @@ Retirez ce fichier après utilisation par sécurité `sudo rm /var/www/html/info
 
 
 ## Il y a un problème avec rtorrent !!!
+* `ps aux | grep rtorrent`  
+doit vous donner 3 processus en mono-utilisateur, qui doivent ressembler à :  
+`Ss   14:22   0:00 SCREEN -fn -dmS rtd nice -19 rtorrent` le processus de screen  
+`SNsl+ 14:22   0:00 rtorrent` le processus rtorrent  
+`S+   14:25   0:00 grep --color=auto rtorrent` le processus du grep que vous venez de faire ;)  
 * Vérifier que rtorrent est bien installé  
 `pgrep rtorrent` doit vous donner un id de processus.  
 Si pas de processus rtorrent, essayez de le lancer manuellement :   
@@ -49,15 +54,17 @@ Si rtorrent ne se lance pas ... il est mal installer, l'installer manuellement, 
 `su -l <nom utilisateur> -c 'screen -fn -dmS rtd nice -19 rtorrent`   
 puis `pgrep rtorrent`  
 * Si vous avez enfin un processus, c'est au niveau des fichiers gérant le daemon qu'est le problème :   
-`service rtorrentd start` vérifiez avec pgrep  
+`service rtorrentd restart` vérifiez avec pgrep  
 Tenter votre chance avec un reboot, le daemon devrait fonctionner, vérifiez avec pgrep  
-* Si rien ne vas :-1: Vérifiez les fichiers ad hoc dans /etc : 
-1. /etc/init/rtorrent.conf ou /etc/init.d/rtorrentd.sh, vérifier leur présence, qu'ils sont bien en `rwxrwxr-x root:root` et que leur contenu est ok par fichier acompagnant le script.
-2. idem avec /home/<votre nom d'user>/.rtorrent.rc
-3. vérifier également la présence des liens symboliques dans les répertoires `/etc/rc6d rc5.d et rc4.d`
-4. Après ttes modif sur ces fichiers recharger la config avec   
+* Si rien ne vas :-1: Vérifiez les fichiers ad hoc dans /etc :  
+/etc/init/rtorrent.conf vérifier sa présence, qu'il est bien en `rwxrwxr-x  
+root:root` et que son contenu est ok par rapport au fichier accompagnant le script.  
+idem avec /etc/init.d/rtorrentd.s  
+idem avec /home/<votre nom d'user>/.rtorrent.rc  
+vérifier également la présence des liens symboliques dans les répertoires `/etc/rc6d rc5.d et rc4.d`  
+Après ttes modif sur ces fichiers recharger la config avec   
 `systemctl daemon-reload`  
-et `service rtorrentd start` vérifiez avec pgrep  
+et `service rtorrentd restart` vérifiez avec pgrep  
 * Si rien de rien fonctionne ... réinstaller manuellement avec :  
 `sudo apt-get install xmlrpc-api-utils libtorrent14 rtorrent` pour debian  
 `sudo apt-get install xmlrpc-api-utils libtorrent19 rtorrent` pour ubuntu  
