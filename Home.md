@@ -1,4 +1,4 @@
-# Bienvenu 
+# Bienvenu
 ## sur le wiki d'Handy-Install-Web-Server-ruTorrent-Cakebox !
 
 Sur un serveur nu type kimsufi ou vps d'OVH en Debian 8.x ou Ubuntu 16.x ce script permet :
@@ -17,6 +17,8 @@ En option :
 * Sécuriser l’accès ssh du  serveur en interdisant root et en changeant le port
 
 * En fin de script récapituler tous les accès serveur, identifiants et mots de passe.
+
+### HiwsT-util.sh permet de rajouter des utilisateurs à ruTorrent !!!
 
 Tout cela paraîtra plus facile après avoir lu les pages suivantes en particulier les Tips  
 De nombreuses explications sont données à l'utilisateur en cas de problème durant l'exécution du script.

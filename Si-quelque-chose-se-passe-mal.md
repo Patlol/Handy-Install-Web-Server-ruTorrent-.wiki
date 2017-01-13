@@ -2,17 +2,10 @@ _La plus part des manips suivantes peuvent se faire lorsque le script ce met en 
 
 Première chose à faire, remontez dans le terminal pour voir s'il n'y a pas des messages d'erreur.
 
-
-## Ne pas confondre `su` et `login`
-Une fois l'utilisateur créé avec le script il faut le relancer.
-Vous devez d'abord vous loguer avec cet utilisateur, puis lancer le script avec sudo.
-Changer d'utilisateur avec `su toto` et ce loguer avec `login toto` n'est pas la même chose.
-
-
 ## Une erreur c'est produite durant l'installation des paquets.
 - Peut être du à l'indisponibilité d'une source, c'est momentané, réessayé plus tard.
-- Ou du au changement de nom des paquets (version). Je vous rappelle que ce script est prévu pour Debian 8 et Ubuntu 16. Les listes de paquets à installer sont centralisés au début du script, vous pouvez les modifier à vos risques et périls. 
- 
+- Ou du au changement de nom des paquets (version). Je vous rappelle que ce script est prévu pour Debian 8 et Ubuntu 16. Les listes de paquets à installer sont centralisés au début du script, vous pouvez les modifier à vos risques et périls.
+
 1. Dans une autre console, vérifier le nom des paquets en cause avec  
 `sudo aptitude search <nom partiel du paquet('php' pour 'php7.0-dev' par exemple)> | grep ^i`  
 pour trouver les noms correctes. _Pour cette recherche utiliser aptitude et non apt_
@@ -86,5 +79,5 @@ La configuration de départ est :
 `PermitRootLogin <yes>`  
 Après correction  
 `sudo service ssh restart` et  
-`service ssh status`	
+`service ssh status`  
 **NE PAS REBOOTER, NE PAS COUPER votre connection SSH**	 avant d'avoir vérifié ce fichier.
