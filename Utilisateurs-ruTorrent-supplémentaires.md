@@ -3,13 +3,13 @@ Avec le script  __HiwsT-util__  il est possible de créer des utilisateurs ruTor
 Il se trouve dans `/home/<utilisaterur>/HiwsT` Le lancer en `sudo`  
 `sudo HiwsT-util.sh`
 
-### fonctionnalités
-- Saisie du nom
+### Fonctionnalités
+- Saisie du nom utilisateur
 - Vérifie que ce nom n'est pas déjà utilisé
 - Saisie du mot de passe
 - Création d'un utilisateur linux sous ce nom et mot de passe
 - Création des répertoires de téléchargement
-- Modifie la config du daemon rtorrent pour que chaque utilisateur est son processus
+- Modification de la config du daemon rtorrent pour que chaque utilisateur est son processus
 - Création d'un utilisateur ruTorrent, son répertoire et sa config
 - Sécurise ruTorrent
 - Sécurise la connexion sftp. Interdie la connexion ssh
