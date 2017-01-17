@@ -11,19 +11,19 @@ _Installer git si nécessaire :
 `apt-get update &&  apt-get install git`_
 
 `cd /tmp`  
-`git clone https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-.git`  
+`git clone https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-.git --depth=1`  
 `cd Handy-Install-Web-Server-ruTorrent-/`    
-`chmod 775 HiswT.sh`
+`chmod 775 HiwsT.sh`
 
 ### Pour lancer le script  
 Toujours sur _/tmp/Handy-Install-Web-Server-ruTorrent-/_  
 Le repertoire de départ doit être /tmp/Handy........  
-Avec root : `./HiswT.sh`  
+Avec root : `./HiwsT.sh`  
 _Le script se chargera de créer un utilisateur spécifique à la seedbox._  
 Durée du script : moins de 10 mn  
 
 Pensez à consulter les <a href="https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/wiki/Tips">Tips</a>
 
 ### Après l'utilisation du script
-A la fin du script, le répertoire des scripts est copié dans le home de l'utilisateur créé. Vous le retrouverez sous le nom `HiswT`  
-Il contient en particulier `HiswT-util.sh` permettant de rajouter des utilisateurs ruTorrent.
+A la fin du script, le répertoire des scripts est copié dans le home de l'utilisateur créé. Vous le retrouverez sous le nom `HiwsT`  
+Il contient en particulier `HiwsT-util.sh` permettant de rajouter des utilisateurs ruTorrent.

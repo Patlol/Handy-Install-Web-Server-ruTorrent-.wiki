@@ -36,9 +36,9 @@ Retirez ce fichier après utilisation par sécurité `sudo rm /var/www/html/info
 ## Il y a un problème avec rtorrent !!!
 * `ps aux | grep rtorrent`  
 devrait vous donner 3 processus en mono-utilisateur, qui doivent ressembler à :  
-`Ss   14:22   0:00 SCREEN -fn -dmS rtd nice -19 rtorrent`  _le processus screen_   
-`SNsl+ 14:22   0:00 rtorrent`  _le processus rtorrent_   
-`S+   14:25   0:00 grep --color=auto rtorrent`  _le processus du grep que vous venez de faire ;)_   
+`....Ss   14:22   0:00 SCREEN -fn -dmS rtd nice -19 rtorrent`  _le processus screen_   
+`....SNsl+ 14:22   0:00 rtorrent`  _le processus rtorrent_   
+`....S+   14:25   0:00 grep --color=auto rtorrent`  _le processus du grep que vous venez de faire ;)_   
 * Vérifier que rtorrent est bien installé  
 `pgrep rtorrent` doit vous donner un id de processus.  
 Si pas de processus rtorrent, essayez de le lancer manuellement :   
