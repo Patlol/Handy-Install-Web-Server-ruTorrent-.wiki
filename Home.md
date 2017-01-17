@@ -18,7 +18,7 @@ En option :
 
 * En fin de script récapituler tous les accès serveur, identifiants et mots de passe.
 
-### HiwsT-util.sh permet de rajouter des utilisateurs à ruTorrent !!!
+### HiwsT-util.sh permet de rajouter des utilisateurs à ruTorrent et Cakebox !!!
 
 Tout cela paraîtra plus facile après avoir lu les pages suivantes en particulier les Tips  
 De nombreuses explications sont données à l'utilisateur en cas de problème durant l'exécution du script.
