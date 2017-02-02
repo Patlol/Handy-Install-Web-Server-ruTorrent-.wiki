@@ -9,4 +9,10 @@
 * [ ] pour le cas ou ce n'est pas installé d'origine installer un serveur ftp (quel est l'hébergeur qui balance des distribs sans ftp ?)
 * [ ] localiser le script _si vous connaissez un moyen simple de localiser un script bash faite moi signe ..._  
 si non, arf ! je mets tout en anglais :-1: :-1: :-1: vu mon anglais ...
+<<<<<<< HEAD
 * [ ] recherche d'un traducteur bénévole pour la tâche précédentePour toute demande poster dans issues
+=======
+* [ ] recherche d'un traducteur bénévole pour la tâche précédente :1st_place_medal:
+
+Pour toute demande poster dans issues
+>>>>>>> b88e43cb5374fcec3348e95211b7da2797efdc0f
