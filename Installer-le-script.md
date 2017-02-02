@@ -2,7 +2,9 @@
 ### ATTENTION !!!                                                              
 **L'utilisation de ce script doit se faire sur un serveur nu, tel qu'il est livré par votre hébergeur.**  
 **Une installation quelconque risque d'être endommagée par ce script !**  
-**Ne jamais exécuter ce script sur un serveur en production**  
+**Ne jamais exécuter ce script sur un serveur en production**
+
+**Ce script est sans garantie si ce n'est celle d'avoir été testé d'innombrable fois sur un vps ovh et corrigé à chaque découverte de bug.**  
 ***
 
 ##  Installer le script et les fichiers de configuration sur le serveur
@@ -16,8 +18,8 @@ _Installer git si nécessaire :
 `chmod 775 HiwsT.sh`
 
 ### Pour lancer le script  
-Toujours sur _/tmp/Handy-Install-Web-Server-ruTorrent-/_  
-Le repertoire de départ doit être /tmp/Handy........  
+Obligatoirement depuis _/tmp/Handy-Install-Web-Server-ruTorrent-/_  
+_Le repertoire de départ doit être /tmp/Handy........_   
 Avec root : `./HiwsT.sh`  
 _Le script se chargera de créer un utilisateur spécifique à la seedbox._  
 Durée du script : moins de 10 mn  
@@ -25,5 +27,5 @@ Durée du script : moins de 10 mn
 Pensez à consulter les <a href="https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/wiki/Tips">Tips</a>
 
 ### Après l'utilisation du script
-A la fin du script, le répertoire des scripts est copié dans le home de l'utilisateur créé. Vous le retrouverez sous le nom `HiwsT`  
-Il contient en particulier `HiwsT-util.sh` permettant de rajouter des utilisateurs ruTorrent.
+A la fin du script, le répertoire des scripts est copié dans le home de l'utilisateur créé. Vous le retrouverez sous le répertoire `HiwsT`  
+Il contient en particulier `HiwsT-util.sh` permettant de rajouter des utilisateurs ruTorrent et Cakebox, et un fichier témoin `pass1` qui ne doit pas être effacé.
