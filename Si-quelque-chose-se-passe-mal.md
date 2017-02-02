@@ -1,10 +1,11 @@
-_La plus part des manips suivantes peuvent se faire lorsque le script ce met en pause en vous signalant un problème. Sans quitter le script, en ouvrant un deuxième terminal ssh._ cf. [Tips](https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/wiki/Tips#deuxi%C3%A8me-connexion-ssh-durant-lex%C3%A9cution-du-script)
+_La plus part des manips suivantes peuvent se faire lorsque le script ce met en pause en vous signalant un problème. Sans quitter le script, en ouvrant un deuxième terminal ssh._ ( cf. [Tips](https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/wiki/Tips#deuxi%C3%A8me-connexion-ssh-durant-lex%C3%A9cution-du-script) ) _vous pourrez faire toutes les manipulations souhaitables_
 
 Première chose à faire, remontez dans le terminal pour voir s'il n'y a pas des messages d'erreur.
 
 ## Une erreur c'est produite durant l'installation des paquets.
 - Peut être du à l'indisponibilité d'une source, c'est momentané, réessayé plus tard.
 - Ou du au changement de nom des paquets (version). Je vous rappelle que ce script est prévu pour Debian 8 et Ubuntu 16. Les listes de paquets à installer sont centralisés au début du script, vous pouvez les modifier à vos risques et périls.
+
 
 1. Dans une autre console, vérifier le nom des paquets en cause avec  
 `sudo aptitude search <nom partiel du paquet('php' pour 'php7.0-dev' par exemple)> | grep ^i`  
@@ -13,24 +14,27 @@ pour trouver les noms correctes. _Pour cette recherche utiliser aptitude et non 
 Si cela ne fonctionne pas vérifier vos sources de repository sur le net.
 
 
-## Vérifier apache et php
-Apache et php sont vérifiés par le script. Mais ...  
-1. Apache : Une page test est déposée à l'installation d'apache, vérifier quelle existe  
+## Vérifier apache/nginx et php
+Les pages web de test d'Apache/nginx et php sont vérifiés par le script. Mais ...  
+1. Apache/nginx : Une page test est déposée à l'installation d'apache ou de nginx, vérifier quelle existe  
 `http://nomdedomaine ou IP`
 Si rien ne s'affiche le problème est trop vaste pour être traité ici qWant et les forums sont vos amis.  
-Vous pouvez commencez par les réinstaller manuellement, vérifier qu'il n'y a pas de messages d'erreur avec :
+Vous pouvez commencer par les réinstaller manuellement, vérifier qu'il n'y a pas de messages d'erreur avec :  
 `sudo apt-get update`  
 `sudo apt-get install apache2 apache2-utils libapache2-mod-php5`  
+ou  
+`sudo apt-get install nginx-full apache2-utils`  _Debian_  
+`sudo apt-get install nginx apache2-utils`  _Ubuntu_  
 2. php :  
+Si la page test de php a été effacée, vous pouvez la recréer avec :  
 `sudo echo "<?php phpinfo(); ?>" >/var/www/html/info.php`  
 `http://nomdedomaine ou IP/info.php`  
 Commencez par les réinstaller manuellement, vérifier qu'il n'y a pas de messages d'erreur avec :   
-`sudo apt-get update`  
-Pour Debian  
-`sudo apt-get install php5 php5-cli php5-dev php5-fpm php5-curl php5-geoip php5-mcrypt php5-xmlrpc`  
-Pour Ubuntu  
-`sudo apt-get install php7.0 php7.0-cli php7.0-dev php7.0-fpm php7.0-curl php-geoip php7.0-mcrypt php7.0-xmlrpc`  
-Retirez ce fichier après utilisation par sécurité `sudo rm /var/www/html/info.php`  
+`sudo apt-get update`   
+`sudo apt-get install php5 php5-cli php5-dev php5-fpm php5-curl php5-geoip php5-mcrypt php5-xmlrpc`  _Debian_  
+`sudo apt-get install php7.0 php7.0-cli php7.0-dev php7.0-fpm php7.0-curl php-geoip php7.0-mcrypt php7.0-xmlrpc`  _Ubuntu_  
+Effacer _info.php_ après utilisation par sécurité  
+`sudo rm /var/www/html/info.php`  
 
 
 ## Il y a un problème avec rtorrent !!!
@@ -42,7 +46,8 @@ devrait vous donner 3 processus en mono-utilisateur, qui doivent ressembler à :
 * Vérifier que rtorrent est bien installé  
 `pgrep rtorrent` doit vous donner un id de processus.  
 Si pas de processus rtorrent, essayez de le lancer manuellement :   
-`rtorrent` Pour sortir de rtorrent 'Ctrl-q'  
+`rtorrent`   
+Pour sortir de rtorrent 'Ctrl-q'  
 Si rtorrent ne se lance pas ... il est mal installer, l'installer manuellement, voir le dernier point de ce chapitre.
 
 * Si rtorrent fonctionne manuellement, tester avec screen   
@@ -51,6 +56,9 @@ Si rtorrent ne se lance pas ... il est mal installer, l'installer manuellement, 
 puis `pgrep rtorrent`  
 * Si vous avez enfin un processus, c'est au niveau des fichiers gérant le daemon qu'est le problème :   
 `service rtorrentd restart` vérifiez avec pgrep  
+en cas de problème avec restart  
+`journalctl -xn`  
+vous donnera de précieuses informations.  
 Tenter votre chance avec un reboot, le daemon devrait fonctionner, vérifiez avec pgrep  
 * Si rien ne vas :-1: Vérifiez les fichiers ad hoc dans /etc :  
 /etc/init/rtorrent.conf vérifier sa présence, qu'il est bien en `rwxrwxr-x  

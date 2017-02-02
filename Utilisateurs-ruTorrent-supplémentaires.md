@@ -12,11 +12,11 @@ Il se trouve dans `/home/<utilisaterur>/HiwsT` Le lancer en `sudo`
 - Modification de la config du daemon rtorrent pour que chaque utilisateur est son processus
 - Création d'un utilisateur ruTorrent, son répertoire et sa config
 - Sécurise ruTorrent
-- Sécurise la connexion sftp. Interdie la connexion ssh
+- Sécurise la connexion sftp. interdit la connexion ssh
 
 ### Carractéristiques des utilisateurs supplémentaires
 Il faut voir le premier utilisateur créé à l'installation avec `HiwsT.sh` comme un "super utilisateur".
-Il est le seul à avoir un accès ssh, le seul à pouvoir naviguer dans tous les répertoires avec sftp.
+Il est le seul à avoir un accès ssh, le seul à pouvoir naviguer dans tous les répertoires avec sftp et le seul à pouvoir utiliser "sudo"
 
 Les autres utilisateurs ont leurs répertoires de téléchargement propre et n'ont pas accès aux autres.
 Ils ont évidemment leur propre interface ruTorrent, qu'ils peuvent paramétrer.
