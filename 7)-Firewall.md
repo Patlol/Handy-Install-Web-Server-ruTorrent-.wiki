@@ -6,4 +6,13 @@ UFW est un nouvel outil de configuration simplifié en ligne de commande de Netf
 Pour toutes infos voir  
 [Article sur debian facile](https://debian-facile.org/doc:systeme:ufw)  
 [et ubuntu.fr](https://doc.ubuntu-fr.org/ufw)  
-sans oublier `man ufw`  
+sans oublier `man ufw`   
+[Un peu de théorie](https://inetdoc.net/guides/iptables-tutorial/tcpiprepetition.html) 
+
+### Astuce
+
+Pour voir les services **actifs** sur votre machine :  
+`sudo service --status-all`  
+Pour voir tous les services disponibles :  
+`less /etc/services`  
+_Ce sont les services avec leurs ports théoriques. Par exemple 22 pour ssh_  
