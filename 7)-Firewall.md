@@ -9,7 +9,7 @@ Pour toutes infos voir
 sans oublier `man ufw`   
 [Un peu de théorie](https://inetdoc.net/guides/iptables-tutorial/tcpiprepetition.html) 
 
-### Astuce
+### Astuces
 
 Pour voir les services **actifs** sur votre machine :  
 `sudo service --status-all`  
