@@ -80,12 +80,15 @@ Consultez journalctl :
 `sudo journalctl -xe`  
 Tout ce passe dans le fichier `/etc/ssh/sshd_config` Le vérifiez avant de couper la connexion ssh.  
 Paramètres modifiés :  
-`port <port choisi>`, `AllowUsers <nom utilisateur>` et  `PermitRootLogin <yes|no>`  
+`port <port choisi>`  
+ `AllowUsers <nom utilisateur>`  
+ `PermitRootLogin <yes|no>`  
+
 La configuration de départ est :  
-`port `  
+`port 22`  
 ~~`AllowUsers <nom utilisateur>`~~  
-`PermitRootLogin <yes>`  
+`PermitRootLogin yes`  
 Après correction  
-`sudo service ssh restart` et  
+`sudo service ssh restart`  
 `service ssh status`  
 **NE PAS REBOOTER, NE PAS COUPER votre connection SSH**	 avant d'avoir vérifié ce fichier.
