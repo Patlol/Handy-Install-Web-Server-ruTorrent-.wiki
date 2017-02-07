@@ -1,3 +1,8 @@
+Avec le script **HiwsT-util** il est possible d'activer un firewall avec les ports nécessaires à ssh, sftp, rutorrent et cakebox ouverts.
+
+Il se trouve dans /home/\<utilisaterur\>/HiwsT Le lancer en sudo  
+`sudo HiwsT-util.sh`
+
 ## UFW
 _Uncomplicated FireWall_
 
