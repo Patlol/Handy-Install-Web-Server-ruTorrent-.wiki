@@ -16,3 +16,5 @@ Pour voir les services **actifs** sur votre machine :
 Pour voir tous les services disponibles :  
 `less /etc/services`  
 _Ce sont les services avec leurs ports théoriques. Par exemple 22 pour ssh_  
+
+![copie d'écran](http://www.hostingpics.net/viewer.php?id=693610firewall.png)
