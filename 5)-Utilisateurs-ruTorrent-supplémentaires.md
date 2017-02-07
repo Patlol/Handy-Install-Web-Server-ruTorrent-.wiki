@@ -20,4 +20,4 @@ Il est le seul à avoir un accès ssh, le seul à pouvoir naviguer dans tous les
 
 Les autres utilisateurs ont leurs répertoires de téléchargement propre et n'ont pas accès aux autres.
 Ils ont évidemment leur propre interface ruTorrent, qu'ils peuvent paramétrer.
-Ils n'ont pas d'accès ssh.
+Ils n'ont pas d'accès ssh. Ils ont un accès sftp restreint à leur /home
