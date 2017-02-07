@@ -17,4 +17,5 @@ Pour voir tous les services disponibles :
 `less /etc/services`  
 _Ce sont les services avec leurs ports théoriques. Par exemple 22 pour ssh_  
 
-![copie d'écran](http://www.hostingpics.net/viewer.php?id=693610firewall.png)
+![copie d'écran](http://img15.hostingpics.net/pics/329724firewall.png)  
+![copie d'écran](http://img15.hostingpics.net/pics/172443firewall2.png)
