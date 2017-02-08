@@ -18,7 +18,7 @@ Si cela ne fonctionne pas vérifier vos sources de repository sur le net.
 Les pages web de test d'Apache/nginx et php sont vérifiés par le script. Mais ...  
 1. Apache/nginx : Une page test est déposée à l'installation d'apache ou de nginx, vérifier quelle existe  
 `http://nomdedomaine ou IP`
-Si rien ne s'affiche le problème est trop vaste pour être traité ici qWant et les forums sont vos amis.  
+Si rien ne s'affiche le problème est trop vaste pour être traité ici [Qwant](https://www.qwant.com/) et les forums sont vos amis.  
 Vous pouvez commencer par les réinstaller manuellement, vérifier qu'il n'y a pas de messages d'erreur avec :  
 `sudo apt-get update`  
 `sudo apt-get install apache2 apache2-utils libapache2-mod-php5`  
