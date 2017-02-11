@@ -6,7 +6,7 @@
 * [x] installation au choix d'apache ou nginx
 * [ ] installer en option ~~une dropbox like (si demande) encore mieux cozycloud/~~owncloud (multiutilisateur lui aussi)
 * [x] proposer un pare-feu
-* [ ] installer un vpn, oh oui ! :+1:
+* [x] installer un vpn, oh oui ! :+1:
 * [ ] pour le cas ou ce n'est pas installé d'origine installer un serveur ftp (quel est l'hébergeur qui balance des distribs sans ftp ?)
 * [ ] quotas pour le multi-utilisateur ?
 * [ ] serveur mail / webmail
