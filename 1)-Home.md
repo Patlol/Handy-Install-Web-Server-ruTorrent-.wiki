@@ -16,7 +16,7 @@ En option :
 * Sécuriser Cakebox avec un utilisateur et mot de passe
 * Installer WebAdmin en ssl avec root comme utilisateur
 * Sécuriser l’accès ssh du  serveur en interdisant root et en changeant le port
-* Installer OpenVPN
+* Installer OpenVPN ( HiwsT-util)
 * En fin de script récapituler tous les accès serveur, identifiants et mots de passe.
 
 ### ruTorrent  [(site)](https://github.com/Novik/ruTorrent)
