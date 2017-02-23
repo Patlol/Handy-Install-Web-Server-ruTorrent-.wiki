@@ -15,11 +15,12 @@ Si cela ne fonctionne pas vérifier vos sources de repository sur le net.
 
 
 ## Vérifier apache/nginx et php
-Les pages web de test d'Apache/nginx et php sont vérifiés par le script. Mais ...  
+Les pages web de test d'Apache/nginx et php sont vérifiés par le script.  
+Le message d'erreur vous signalant que ces pages ne s'affichent pas correctement, vous indique quelle page est fautive.    
 1. Apache/nginx : Une page test est déposée à l'installation d'apache ou de nginx, vérifier quelle existe  
 `http://nomdedomaine ou IP`
 Si rien ne s'affiche le problème est trop vaste pour être traité ici [Qwant](https://www.qwant.com/) et les forums sont vos amis.  
-Vous pouvez commencer par les réinstaller manuellement, vérifier qu'il n'y a pas de messages d'erreur avec :  
+Vous pouvez commencer par réinstaller manuellement les paquets, vérifier qu'il n'y a pas de messages d'erreur avec :  
 `sudo apt-get update`  
 `sudo apt-get install apache2 apache2-utils libapache2-mod-php5`  
 ou  
@@ -29,7 +30,7 @@ ou
 Si la page test de php a été effacée, vous pouvez la recréer avec :  
 `sudo echo "<?php phpinfo(); ?>" >/var/www/html/info.php`  
 `http://nomdedomaine ou IP/info.php`  
-Commencez par les réinstaller manuellement, vérifier qu'il n'y a pas de messages d'erreur avec :   
+Commencez par les réinstaller manuellement les paquets, vérifier qu'il n'y a pas de messages d'erreur avec :   
 `sudo apt-get update`   
 `sudo apt-get install php5 php5-cli php5-dev php5-fpm php5-curl php5-geoip php5-mcrypt php5-xmlrpc`  _Debian_  
 `sudo apt-get install php7.0 php7.0-cli php7.0-dev php7.0-fpm php7.0-curl php-geoip php7.0-mcrypt php7.0-xmlrpc`  _Ubuntu_  
