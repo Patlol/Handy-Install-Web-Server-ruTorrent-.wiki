@@ -1,7 +1,7 @@
 # Bienvenu
 ## sur le wiki d'Handy-Install-Web-Server-ruTorrent-Cakebox !
 
-Sur un serveur nu type kimsufi ou vps d'OVH en Debian 8.x ou Ubuntu 16.x ce script permet :
+Sur un serveur neuf type kimsufi ou vps d'OVH en Debian 8.x ou Ubuntu 16.x ce script permet :
 * Vérifier la distribution et version de l'OS.
 * De créer un utilisateur spécifique.
 * Vérifier qu'aucun serveur http n'est installer / proposer l'installation d'apache ou nginx.

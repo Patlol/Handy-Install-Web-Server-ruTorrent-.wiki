@@ -1,4 +1,4 @@
-Avec le script **HiwsT-util** il est possible d'activer un firewall avec les ports nécessaires à ssh, sftp, rutorrent, cakebox et Webmin ouverts.
+Avec le script **HiwsT-util** il est possible d'activer le firewall avec les ports nécessaires à ssh, sftp, rutorrent, cakebox et Webmin openVPN ouverts.
 
 Il se trouve dans /home/\<utilisaterur\>/HiwsT Le lancer en sudo  
 `sudo HiwsT-util.sh`
@@ -12,7 +12,7 @@ Pour toutes infos voir
 [Article sur debian facile](https://debian-facile.org/doc:systeme:ufw)  
 [et ubuntu.fr](https://doc.ubuntu-fr.org/ufw)  
 sans oublier `man ufw`   
-[Un peu de théorie](https://inetdoc.net/guides/iptables-tutorial/tcpiprepetition.html) 
+[Un peu de théorie](https://inetdoc.net/guides/iptables-tutorial/tcpiprepetition.html)
 
 ### Astuces
 
