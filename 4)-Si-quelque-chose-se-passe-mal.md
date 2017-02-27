@@ -92,4 +92,5 @@ La configuration de départ est :
 Après correction  
 `sudo service ssh restart`  
 `service ssh status`  
-**NE PAS REBOOTER, NE PAS COUPER votre connection SSH**	 avant d'avoir vérifié ce fichier.
+**NE PAS REBOOTER, NE PAS COUPER votre connection SSH**	 avant d'avoir vérifié ce fichier.  
+**_La config de départ se trouve dans sshd_config.dist_**
