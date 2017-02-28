@@ -1,6 +1,7 @@
 _La plus part des manips suivantes peuvent se faire lorsque le script ce met en pause en vous signalant un problème. Sans quitter le script, en ouvrant un deuxième terminal ssh._ ( cf. [Tips](https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/wiki/3\)-Tips#deuxi%C3%A8me-connexion-ssh-durant-lex%C3%A9cution-du-script) ) _vous pourrez faire toutes les manipulations souhaitables_
 
-Première chose à faire, remontez dans le terminal pour voir s'il n'y a pas des messages d'erreur.
+Première chose à faire, remontez dans le terminal pour voir s'il n'y a pas des messages d'erreur.  
+Vous trouverez dans le répertoire des scripts un fichier `trace` contenant la redirection de la sortie _stderr_ du shell.
 
 ## Une erreur c'est produite durant l'installation des paquets.
 - Peut être du à l'indisponibilité d'une source, c'est momentané, réessayé plus tard.
