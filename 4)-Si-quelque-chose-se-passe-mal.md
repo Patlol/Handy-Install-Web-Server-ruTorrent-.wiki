@@ -94,4 +94,29 @@ Après correction
 `sudo service ssh restart`  
 `service ssh status`  
 **NE PAS REBOOTER, NE PAS COUPER votre connection SSH**	 avant d'avoir vérifié ce fichier.  
-**_La config de départ se trouve dans sshd_config.dist_**
+**La config de départ se trouve dans 'sshd_config.dist'**
+
+## Vous n'avez pas de caractères accentués
+
+Si les caractères accentués sont remplacés par des espaces ou des caractères spéciaux, vous avez un problème de localisation.  
+Par exemple avec un  
+ `apt-get update && apt-get upgrade`  
+ vous obtiendrez ce type de message :  
+`erreurs :	LANGUAGE = (unset),`  
+`LC_ALL = (unset),`  
+`LANG = "fr_FR.UTF-8"`  
+`pas de car accentués`  
+
+La formule magique est :  
+`dpkg-reconfigure locales`  
+ Vous cochez 'fr_FR.UTF-8'  puis  
+`reboot`  
+
+Vous pouvez vérifiez avec  
+`export`  
+vous aurez :  
+`declare -x LANG="fr_FR.UTF-8"`  
+`declare -x LANGUAGE="fr"`  
+`declare -x LC_ALL="fr_FR.UTF-8"`  
+
+Ouf !
