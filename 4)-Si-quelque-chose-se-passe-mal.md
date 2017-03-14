@@ -100,21 +100,22 @@ Après correction
 
 Si les caractères accentués sont remplacés par des espaces ou des caractères spéciaux, vous avez un problème de localisation.  
 Par exemple avec un  
- `apt-get update && apt-get upgrade`  
- vous obtiendrez ce type de message :  
+`apt-get update && apt-get upgrade`  
+vous obtiendrez ce type de message :  
 `erreurs :	LANGUAGE = (unset),`  
 `LC_ALL = (unset),`  
-`LANG = "fr_FR.UTF-8"`  
-`pas de car accentués`  
+`LANG = "fr_FR.UTF-8"`   
 
 La formule magique est :  
 `dpkg-reconfigure locales`  
- Vous cochez 'fr_FR.UTF-8'  puis  
+Vous cochez  
+`[*] fr_FR.UTF-8 UTF-8`  
+puis  
 `reboot`  
 
 Vous pouvez vérifiez avec  
 `export`  
-vous aurez :  
+vous aurez quelque chose comme :  
 `declare -x LANG="fr_FR.UTF-8"`  
 `declare -x LANGUAGE="fr"`  
 `declare -x LC_ALL="fr_FR.UTF-8"`  
