@@ -3,9 +3,9 @@
 ### Connexion ssh avant l’exécution du script (et après si pas de sécurisation ssh)
 
 Votre hébergeur vous donne une IP, un utilisateur et un mot de passe  
-xx.xxx.xx.xxx  
-root  
-aaAAzzZZZ12
+IP : xx.xxx.xx.xxx  
+user : root  
+password : xxxxxxxxxxxxxx
 
 Pour vous connecter depuis votre PC local -> serveur  
 sous linux   
@@ -31,6 +31,9 @@ Cette modification est effective en toute fin de script.
 Sous linux la connexion se fait par  
 `ssh -p<port indiqué> <utilisateur>@<IP>`  
 Sous windows modifier PuTTY
+
+Si vous avez gardé le port par défaut :   
+`ssh <utilisateur>@<IP>`  
 
 ### Connexion sftp après l'exécution du script
 Dans ce cas de figure, la connexion sftp sera donc
