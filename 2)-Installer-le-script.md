@@ -9,16 +9,19 @@
 
 ##  Installer le script et les fichiers de configuration sur le serveur
 
+La première connexion ssh ce fait en root, si non passer en root avec : `su`
+si impossible d'utiliser `su` utiliser les commandes ci-dessous avec `sudo`
+
 _Installer git si nécessaire :  
 `apt-get update &&  apt-get install git`_
 
-`cd /tmp`  
+`cd /root`  
 `git clone https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-.git --depth=1`  
 `cd Handy-Install-Web-Server-ruTorrent-/`    
 `chmod 775 HiwsT.sh`
 
 ### Pour lancer le script  
-Obligatoirement depuis _/tmp/Handy-Install-Web-Server-ruTorrent-/_  
+Obligatoirement depuis _/root/Handy-Install-Web-Server-ruTorrent-/_  
 _Le repertoire de départ doit être /tmp/Handy........_   
 Avec root : `./HiwsT.sh`  
 _Le script se chargera de créer un utilisateur spécifique à la seedbox._  
