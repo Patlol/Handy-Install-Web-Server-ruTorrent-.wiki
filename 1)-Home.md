@@ -24,9 +24,9 @@ En option :
 ruTorrent est une interface web en PHP permettant d'accéder au client Bittorent _rTorrent_. Il est basé sur l'interface de _µTorrent_, ce qui le rend très agréable à utiliser.  
 Il est léger, extensible (nombreux plugins), multi-utilisateurs et d'un look agréable.
 
-### Cakebox  [(site)](https://github.com/cakebox/cakebox)
+### Cakebox  :warning: Cakebox est "DEPRECATED" :warning: voir [ici](https://github.com/cakebox/cakebox) et [ici](https://github.com/cakebox/cakebox/issues/216) :warning:
 
-Cakebox vous permettra, sur une interface graphique web, de streamer, naviguer et partager vos films depuis la seedbox, sans les télécharger sur votre PC. Il est multi-utilisateurs.
+Cakebox vous permettra, sur une interface graphique web, naviguer et partager vos films depuis la seedbox, sans les télécharger sur votre PC. Il est multi-utilisateurs.
 
 ### Webmin  [(site)](http://www.webmin.com/)
 
