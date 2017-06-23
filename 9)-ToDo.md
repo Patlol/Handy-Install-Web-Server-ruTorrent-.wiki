@@ -4,12 +4,12 @@
 * [x] cakebox en multi-utilisateur
 * [x] fonctionnalité supplémentaires à HiwsT-util
 * [x] installation au choix d'apache ou nginx
-* [ ] installer en option ~~une dropbox like (si demande) encore mieux cozycloud/~~owncloud (multiutilisateur lui aussi)
+* [X] installer en option ~~une dropbox like (si demande) encore mieux cozycloud/~~owncloud (multiutilisateur lui aussi)
 * [x] proposer un pare-feu
 * [x] installer un vpn
 * [x]  i/f utilisateur avec dialog
-* [ ] installer un cloud perso (ownCloud)
-* [ ] :warning: trouver une solution de remplacement a Cakebox (streaming)
+* [X] installer un cloud perso (ownCloud)
+* [ ] :warning: trouver une solution de streaming
 * [ ] pour le cas ou ce n'est pas installé d'origine installer un serveur ftp (quel est l'hébergeur qui balance des distribs sans ftp ?)
 * [ ] ~~quotas pour le multi-utilisateur ?~~ _pas possible sur vps_
 * [ ] serveur mail / webmail
