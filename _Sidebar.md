@@ -1,9 +1,9 @@
 - [Home](Home)
 - [Installer le script](Installer_le_script)
-- [Tips]  
-- [Si quelque chose se passe mal]  
-- [Utilisateurs supplémentaires]  
-- [Firewall]  
-- [VPN]  
-- [OwnCloud]  
-- [To Do]
+- [Tips](Tips)
+- [Si quelque chose se passe mal](Si-quelque-chose-se-passe-mal)
+- [Utilisateurs supplémentaires](Utilisateurs_supplémentaires)
+- [Firewall](Firewall)
+- [VPN](VPN)
+- [OwnCloud](owncloud)  
+- [To Do](ToDo)
