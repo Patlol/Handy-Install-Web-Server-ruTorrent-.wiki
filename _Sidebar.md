@@ -1,5 +1,5 @@
-- [Home](Home.md)
-- [Installer le script](installer le script)
+- [Home](Home)
+- [Installer le script](installerlescript)
 - [Tips]  
 - [Si quelque chose se passe mal]  
 - [Utilisateurs supplémentaires]  
