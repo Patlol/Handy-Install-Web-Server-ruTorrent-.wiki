@@ -1,5 +1,5 @@
 - [Home](Home)
-- [Installer le script](Installer_le_script)
+- [Installer le script](Installer le script)
 - [Tips]  
 - [Si quelque chose se passe mal]  
 - [Utilisateurs supplémentaires]  
