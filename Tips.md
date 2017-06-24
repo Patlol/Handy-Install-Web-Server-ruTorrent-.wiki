@@ -14,14 +14,13 @@ sous windows
 utiliser **PuTTY** innombrables tutos disponibles  
 
 ### Deuxième connexion ssh durant l'exécution du script  
-_pseudo allocation tty_
 
-sous linux  
+- sous linux vous pouvez utiliser une _pseudo allocation tty_  
 `ssh -t root@xx.xxx.xx.xxx mc`  
 sous Windows, sans doute possible avec PuTTY ... (Je n'ai pas mis les mains dans windaube depuis 20 ans et je m'en porte très bien !)
-
-Lance l'utilitaire Midnight Commander (mc) après son installation par le script (première vague d'installation au début du script)  
-Avec cet utilitaire vous pourrez, en cas de problème, naviguer et entrer des commandes (CTRL-o) sur une deuxième console sans quitter le script. Choisir _nano_ comme éditeur.
+- ou lancer une 2ème connexion avec `ssh root@xx.xxx.xx.xxx` et
+lancer l'utilitaire Midnight Commander (mc) après son installation par le script (première vague d'installation au début du script).  
+- Avec cet utilitaire vous pourrez, en cas de problème, naviguer et entrer des commandes (CTRL-o) sur une deuxième console sans quitter le script. Choisir _nano_ comme éditeur.
 
 ### Connexion ssh après l'exécution du script si ssh sécurisé
 Si vous avez accepté cette option,

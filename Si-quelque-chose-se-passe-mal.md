@@ -1,4 +1,4 @@
-_La plus part des manips suivantes peuvent se faire lorsque le script ce met en pause en vous signalant un problème. Sans quitter le script, en ouvrant un deuxième terminal ssh._ ( cf. [Tips](https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/wiki/3\)-Tips#deuxi%C3%A8me-connexion-ssh-durant-lex%C3%A9cution-du-script) ) _vous pourrez faire toutes les manipulations souhaitables_
+_La plus part des manips suivantes peuvent se faire lorsque le script ce met en pause en vous signalant un problème. Sans quitter le script, en ouvrant un deuxième terminal ssh. vous pourrez faire toutes les manipulations souhaitables_
 
 Première chose à faire, remontez dans le terminal pour voir s'il n'y a pas des messages d'erreur.  
 Vous trouverez dans le répertoire des scripts un fichier `trace` contenant la redirection de la sortie _stderr_ du shell.
@@ -9,29 +9,26 @@ Vous trouverez dans le répertoire des scripts un fichier `trace` contenant la r
 
 
 1. Dans une autre console, vérifier le nom des paquets en cause avec  
-`sudo aptitude search <nom partiel du paquet('php' pour 'php7.0-dev' par exemple)> | grep ^i`  
+`sudo aptitude search <nom partiel du paquet('php' pour 'php7.0-dev' par exemple)> [| grep ^i pour les paquets installés] `  
 pour trouver les noms correctes. _Pour cette recherche utiliser aptitude et non apt_
 2. Les installer manuellement avec `sudo apt-get install <nom correcte du paquet>`  
-Si cela ne fonctionne pas vérifier vos sources de repository sur le net.
+3. Si cela ne fonctionne pas vérifier vos sources de repository sur le net.
 
 
-## Vérifier apache/nginx et php
-Les pages web de test d'Apache/nginx et php sont vérifiés par le script.  
+## Il y a un problème avec apache ou php !!!
+Les pages web de test d'Apache et php sont vérifiés par le script.  
 Le message d'erreur vous signalant que ces pages ne s'affichent pas correctement, vous indique quelle page est fautive.    
-1. Apache/nginx : Une page test est déposée à l'installation d'apache ou de nginx, vérifier quelle existe  
-`http://nomdedomaine ou IP`
+1. Apache : Une page test est déposée à l'installation d'apache, vérifier quelle existe  
+`http://nomdedomaine ou IP`  
 Si rien ne s'affiche le problème est trop vaste pour être traité ici [Qwant](https://www.qwant.com/) et les forums sont vos amis.  
 Vous pouvez commencer par réinstaller manuellement les paquets, vérifier qu'il n'y a pas de messages d'erreur avec :  
 `sudo apt-get update`  
-`sudo apt-get install apache2 apache2-utils libapache2-mod-php5`  
-ou  
-`sudo apt-get install nginx-full apache2-utils`  _Debian_  
-`sudo apt-get install nginx apache2-utils`  _Ubuntu_  
+`sudo apt-get install apache2 apache2-utils libapache2-mod-php5`    
 2. php :  
 Si la page test de php a été effacée, vous pouvez la recréer avec :  
 `sudo echo "<?php phpinfo(); ?>" >/var/www/html/info.php`  
-`http://nomdedomaine ou IP/info.php`  
-Commencez par les réinstaller manuellement les paquets, vérifier qu'il n'y a pas de messages d'erreur avec :   
+`http://nomdedomaine/info.php ou IP/info.php`  
+Commencez par réinstaller manuellement les paquets, vérifier qu'il n'y a pas de messages d'erreur avec :   
 `sudo apt-get update`   
 `sudo apt-get install php5 php5-cli php5-dev php5-fpm php5-curl php5-geoip php5-mcrypt php5-xmlrpc`  _Debian_  
 `sudo apt-get install php7.0 php7.0-cli php7.0-dev php7.0-fpm php7.0-curl php-geoip php7.0-mcrypt php7.0-xmlrpc`  _Ubuntu_  
@@ -63,10 +60,10 @@ en cas de problème avec restart
 vous donnera de précieuses informations.  
 Tenter votre chance avec un reboot, le daemon devrait fonctionner, vérifiez avec pgrep  
 * Si rien ne vas :-1: Vérifiez les fichiers ad hoc dans /etc :  
-/etc/init/rtorrent.conf vérifier sa présence, qu'il est bien en `rwxrwxr-x  
+*/etc/init/rtorrent.conf* vérifier sa présence, qu'il est bien en `rwxrwxr-x  
 root:root` et que son contenu est ok par rapport au fichier accompagnant le script.  
-idem avec /etc/init.d/rtorrentd.s  
-idem avec /home/<votre nom d'user>/.rtorrent.rc  
+idem avec */etc/init.d/rtorrentd.s*  
+idem avec */home/<votre nom d'user>/.rtorrent.rc*  
 vérifier également la présence des liens symboliques dans les répertoires `/etc/rc6d rc5.d et rc4.d`  
 Après ttes modif sur ces fichiers recharger la config avec   
 `systemctl daemon-reload`  
@@ -78,27 +75,27 @@ et gardez un œil attentif sur les erreurs à l'installation.
 
 
 ## Problème durant la sécurisation SSH
-Consultez journalctl :  
+- Consultez journalctl :  
 `sudo journalctl -xe`  
-Tout ce passe dans le fichier `/etc/ssh/sshd_config` Le vérifiez avant de couper la connexion ssh.  
+Tout ce passe dans le fichier `/etc/ssh/sshd_config` **Le vérifiez avant de couper la connexion ssh.**  
 Paramètres modifiés :  
 `port <port choisi>`  
  `AllowUsers <nom utilisateur>`  
  `PermitRootLogin <yes|no>`  
 
-La configuration de départ est :  
+- La configuration de départ est :  
 `port 22`  
 ~~`AllowUsers <nom utilisateur>`~~  
 `PermitRootLogin yes`  
-Après correction  
+- Après correction  
 `sudo service ssh restart`  
 `service ssh status`  
-**NE PAS REBOOTER, NE PAS COUPER votre connection SSH**	 avant d'avoir vérifié ce fichier.  
-**La config de départ se trouve dans 'sshd_config.dist'**
+**NE PAS REBOOTER, NE PAS COUPER votre connection SSH**	 avant d'avoir vérifié ce fichier. Vous ne pourriez plus accéder à votre serveur en ssh.  
+**La config de départ se trouve dans 'sshd_config.dist'** à copier dans sshd_config si le problème n'est pas résolu.
 
 ## Vous n'avez pas de caractères accentués
 
-Si les caractères accentués sont remplacés par des espaces ou des caractères spéciaux, vous avez un problème de localisation.  
+Si, avant d'utiliser le script, les caractères accentués sont remplacés par des espaces ou des caractères spéciaux, vous avez un problème de localisation.  
 Par exemple avec un  
 `apt-get update && apt-get upgrade`  
 vous obtiendrez ce type de message :  
@@ -106,18 +103,5 @@ vous obtiendrez ce type de message :
 `LC_ALL = (unset),`  
 `LANG = "fr_FR.UTF-8"`   
 
-La formule magique est :  
-`dpkg-reconfigure locales`  
-Vous cochez  
-`[*] fr_FR.UTF-8 UTF-8`  
-puis  
-`reboot`  
-
-Vous pouvez vérifiez avec  
-`export`  
-vous aurez quelque chose comme :  
-`declare -x LANG="fr_FR.UTF-8"`  
-`declare -x LANGUAGE="fr"`  
-`declare -x LC_ALL="fr_FR.UTF-8"`  
-
+Le script se charge de compléter la localisation.  
 Ouf !

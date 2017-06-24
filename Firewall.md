@@ -1,6 +1,8 @@
-Avec le script **HiwsT-util** il est possible d'activer le firewall avec les ports nécessaires à ssh, sftp, rutorrent, cakebox et Webmin openVPN ouverts.
+Avec le script **HiwsT-util** il est possible d'activer facilement iptables avec les ports nécessaires à ssh, sftp, rutorrent et Webmin ouverts.
 
-Il se trouve dans /home/\<utilisaterur\>/HiwsT Le lancer en sudo  
+:warning: **__Activer le firewall avant d'installer openVpn__**
+
+Il se trouve dans /home/utilisaterur/HiwsT Le lancer en sudo  
 `sudo HiwsT-util.sh`
 
 ## UFW
