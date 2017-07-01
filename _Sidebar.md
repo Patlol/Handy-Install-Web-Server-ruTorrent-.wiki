@@ -1,3 +1,4 @@
+https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/wiki/png/France.png
 - [Home](Home)
 - [Installer le script](Installer-le-script)
 - [Tips](Tips)
@@ -7,3 +8,14 @@
 - [VPN](VPN)
 - [OwnCloud](owncloud)  
 - [To Do](ToDo)
+
+https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/wiki/png/United-States.png
+- [Home](Home-en)
+- [Script installation](Script-installation)
+- [Tips](Tips-en)
+- [If something goes wrong](If-something-goes-wrong)
+- [Additional users](Additional-users)
+- [Firewall](Firewall-en)
+- [VPN](VPN-en)
+- [OwnCloud](owncloud-en)  
+- [To Do](ToDo-en)
