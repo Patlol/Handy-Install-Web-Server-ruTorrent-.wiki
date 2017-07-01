@@ -10,6 +10,7 @@
 * [x]  i/f utilisateur avec dialog
 * [X] installer un cloud perso (ownCloud)
 * [ ] :warning: trouver une solution de streaming vidéo
+* [ ] implémenter une fonction d'update des applications
 * [ ] pour le cas ou ce n'est pas installé d'origine installer un serveur ftp (quel est l'hébergeur qui balance des distribs sans ftp ?)
 * [ ] ~~quotas pour le multi-utilisateur ?~~ _pas possible sur vps_
 * [ ] serveur mail / webmail
