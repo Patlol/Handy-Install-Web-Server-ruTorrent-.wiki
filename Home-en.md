@@ -1,42 +1,43 @@
 # Welcome
-## sur le wiki d'Handy-Install-Web-Server-ruTorrent !
+## on Handy-Install-Web-Server-ruTorrent wiki!
 
-Sur un serveur neuf type kimsufi ou vps d'OVH en Debian 8.x ou Ubuntu 16.x ce script permet de :
-* Vérifier la distribution et version de l'OS.
-* Créer un utilisateur linux spécifique.
-* Vérifier qu'aucun serveur http n'est installer.
-* Installer un serveur Linux - apache2 - PHP
-* Installer rtorrent et toute ses dépendances (libtorrent et xmlrpc).
-* Mettre rtorrent avec screen en daemon.
-* Installer ruTorrent avec un utilisateur et mot de passe et un accès ssl.
-* Installer de mediainfo et ffmpeg utilisés par les plugins ruTorrent.
+On fresh server as OVH kimsufi or vps with Debian 8.x or Ubuntu 16.x This script allows:
+* Check distribution and OS version.
+* Create a specific linux user.
+* Check if http server is installed.
+* Install a Linux server - apache2 - PHP
+* Install rtorrent and all its dependencies (libtorrent and xmlrpc).
+* Put rtorrent with screen in daemon.
+* Install ruTorrent with a user and password and ssl access.
+* Install mediainfo and ffmpeg used by the ruTorrent plugins.
 
-En option :
-* Installer WebAdmin en ssl avec root comme utilisateur
-* Sécuriser l’accès ssh du  serveur en interdisant root et en changeant le port
-* En fin de script récapituler tous les accès serveur, identifiants et mots de passe et les sauvegarder dans un fichier.
-* Installer OpenVPN ( HiwsT-util).
-* Installer ownCloud ( HiwsT-util).
-* Ajouter des utilisateurs et bien d'autres choses ( HiwsT-util).
+Optional:
+* Install WebAdmin with root as user and ssl access
+* Secure ssh access by prohibiting root and changing the port
+* At the end of the script summarize all the server accesses, identifiers and passwords and save them in a file.
+* Install OpenVPN (HiwsT-util).
+* Install ownCloud (HiwsT-util).
+* Add users and many other things (HiwsT-util).
 
 ### ruTorrent  [(site)](https://github.com/Novik/ruTorrent)
 
-ruTorrent est une interface web en PHP permettant d'accéder au client Bittorent _rTorrent_. Il est basé sur l'interface de _µTorrent_, ce qui le rend très agréable à utiliser.  
-Il est léger, extensible (nombreux plugins), multi-utilisateurs et d'un look agréable.
+RuTorrent is a PHP web interface to access client Bittorent _rTorrent_. It's based on the interface of _μTorrent_, which makes it very pleasant to use.
+It is light, extensible (many plugins), multi-user and have a nice look.
 
 ### Webmin  [(site)](http://www.webmin.com/)
 
-Webmin vous permettra d'effectuer la plus-part des taches d'administration de votre serveur sur une interface graphique web, tel que configurer fail2ban, des comptes utilisateurs, Apache, DNS, partager des fichiers etc ...  
-Nombreux modules.
+Webmin will allow perform most of your server administration tasks on a web-based GUI, such as configuring fail2ban, user accounts, Apache, DNS, share files etc ...
+Many modules.
 
 ### OpenVPN  [(site)](https://openvpn.net/)
 
-OpenVPN permet à des pairs de s'authentifier entre eux à l'aide d'une clé privée partagée à l'avance, de certificats électroniques ou de couples de noms d'utilisateur/mot de passe. Il utilise de manière intensive la bibliothèque d'authentification OpenSSL ainsi que divers protocoles tel que SSLv3/TLSv1. Il offre de nombreuses fonctions de sécurité et de contrôle particulièrement bien exploitées par le script de [Angristan](https://github.com/Angristan/OpenVPN-install) que j'utilise ici.
+OpenVPN Access Server is a full featured secure network tunneling VPN software solution that integrates OpenVPN server capabilities, enterprise management capabilities, simplified OpenVPN Connect UI, and OpenVPN Client software packages that accommodate Windows, MAC, Linux, Android, and iOS environments.  
+It offers many security and control functions that are particularly well exploited by the [Angristan script](https://github.com/Angristan/OpenVPN-install) that is used here.
 
-### HiwsT-util.sh permet de rajouter des utilisateurs à ruTorrent et openVpn et plein d'autres choses !!!
+### HiwsT-util.sh allows to add users to ruTorrent and openVpn and many other things !!!
 
-Tout cela paraîtra plus facile après avoir lu les pages suivantes en particulier les [Tips](Tips).  
-En cas de problème durant l'exécution le script s’arrête en vous indiquant le problème.
+All this will appear easier after reading the following pages especially the [Tips](Tips-en).
+If there is a issue during the execution, the script stops and indicates the error.
 
-_Merci à tous les contributeurs de rtorrent, ruTorrent, openVpn, ownCloud et WebAdmin pour leurs merveilleuses applications._  
-_Merci égalements aux nombreux auteurs de tutos et de scripts qui m'ont fournis informations et idées sans lesquelles je n'aurai pu réaliser ce projet._
+_Thanks to all the contributors of rtorrent, ruTorrent, openVpn, ownCloud and WebAdmin for their wonderful applications._  
+_Thanks also to the many tutorials and scripts authors that provided information and ideas without which I could not realize this project._
