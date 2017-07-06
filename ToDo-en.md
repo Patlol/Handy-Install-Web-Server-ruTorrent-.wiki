@@ -13,8 +13,9 @@
 * [ ] pour le cas ou ce n'est pas installé d'origine installer un serveur ftp (quel est l'hébergeur qui balance des distribs sans ftp ?)
 * [ ] ~~quotas pour le multi-utilisateur ?~~ _pas possible sur vps_
 * [ ] serveur mail / webmail
-* [ ] localiser le script _si vous connaissez un moyen simple de localiser un script bash faite moi signe ..._  
+* [X] ~~~localiser le script _si vous connaissez un moyen simple de localiser un script bash faite moi signe ..._~~  
 si non, arf ! je mets tout en anglais :-1: :-1: :-1: vu mon anglais ...
-* [ ] recherche d'un traducteur bénévole pour la tâche précédente :1st_place_medal:
+* [ ] recherche d'un traducteur bénévole pour **corriger** la tâche précédente :1st_place_medal:
+* [ ] ajouter des options de mise à jour des applications installées
 
 Pour toute demande poster dans issues
