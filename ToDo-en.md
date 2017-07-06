@@ -16,6 +16,6 @@
 * [X] ~~~localiser le script _si vous connaissez un moyen simple de localiser un script bash faite moi signe ..._~~  
 si non, arf ! je mets tout en anglais :-1: :-1: :-1: vu mon anglais ...
 * [ ] recherche d'un traducteur bénévole pour **corriger** la tâche précédente :1st_place_medal:
-* [ ] ajouter des options de mise à jour des applications installées
+* [ ] ajouter des options de mise à jour des applications installées
 
 Pour toute demande poster dans issues
