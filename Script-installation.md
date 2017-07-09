@@ -1,19 +1,20 @@
 ***
-### ATTENTION !!!                                                              
-**L'utilisation de ce script doit se faire sur un serveur neuf, tel qu'il est livré par votre hébergeur.**  
-**Une installation quelconque risque d'être endommagée par ce script !**  
-**Ne jamais exécuter ce script sur un serveur en production**
+### WARNING!!!                                                               
+**The use of this script must be done on a fresh server
+ as delivered by your host.**  
+**Any installation may be damaged by this script!!!**  
+**Never run this script on a server in production.**
 
-**Ce script est sans garantie si ce n'est celle d'avoir été testé d'innombrable fois sur un vps ovh et corrigé à chaque découverte de bug.**  
+**This script is without any warranty. But it have been tested countless times on an ovh vps and corrected with each bug discovery.**  
 ***
 
-##  Installer le script et les fichiers de configuration sur le serveur
+##  Install the script and configuration files on your server
 
-La première connexion ssh ce fait en root, si non passer en root avec : `su`
+The first ssh connection done in root on the server, if not root, use: `su`
 
-si impossible d'utiliser `su` utiliser les commandes ci-dessous avec `sudo`
+If you can not use `su` use the commands below with `sudo`
 
-_Installer git si nécessaire :  
+_Install git if necessary:    
 `apt-get update &&  apt-get install git`_
 
 `cd /root`  
@@ -21,14 +22,15 @@ _Installer git si nécessaire :
 `cd Handy-Install-Web-Server-ruTorrent-/`    
 `chmod 775 HiwsT.sh`
 
-### Pour lancer le script  
-Obligatoirement depuis _/root/Handy-Install-Web-Server-ruTorrent-/_  
-_Le repertoire de départ doit être /root/Handy........_   
-Avec root : `./HiwsT.sh`  
-_Le script se chargera de créer un utilisateur spécifique à la seedbox._  
-Durée du script : environ de 6 mn  
+### To run the script  
+Only since _/root/Handy-Install-Web-Server-ruTorrent-/_  
+_The direcory must be /root/Handy........_   
+With root: `./HiwsT.sh`  
+_The script will create a specific user for the seedbox._  
+Length of script: about 6 mn  
 
-Pensez à consulter les [Tips](Tips) et [Si quelque chose se passe mal](Si-quelque-chose-se-passe-mal)
-### Après l'utilisation du script
-A la fin du script, le répertoire des scripts est copié dans le home de l'utilisateur linux créé. Vous le retrouverez sous le répertoire `HiwsT`  
-Il contient en particulier `HiwsT-util.sh` (permettant de rajouter des utilisateurs ruTorrent etc...), et un fichier témoin `firstusers` qui ne doit pas être effacé.
+Consider consulting [Tips](Tips-en) and [If something goes wrong](If-something-goes-wrong)
+
+### After using this script
+At the end of the script, script directory is copied to the /home of the new linux user. You will find it under the directory  `/HiwsT`   
+It contains `HiwsT-util.sh` (allowing to add users ruTorrent etc ...), and a file` firstusers` which must not be remove.
