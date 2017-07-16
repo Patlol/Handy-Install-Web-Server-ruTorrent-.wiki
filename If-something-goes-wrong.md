@@ -1,107 +1,111 @@
-_La plus part des manips suivantes peuvent se faire lorsque le script ce met en pause en vous signalant un problème. Sans quitter le script, en ouvrant un deuxième terminal ssh. vous pourrez faire toutes les manipulations souhaitables_
+_Most of the following can be done when the script pauses by notifying a problem. Without leaving the script, opening a second ssh terminal. You can make all the manipulations_
 
-Première chose à faire, remontez dans le terminal pour voir s'il n'y a pas des messages d'erreur.  
-Vous trouverez dans le répertoire des scripts un fichier `trace` contenant la redirection de la sortie _stderr_ du shell.
+First thing to do, scroll up the terminal to see if there are no error messages. You will find in the scripts directory a `trace` file containing the redirection of the shell _stderr_ output.
 
-## Une erreur c'est produite durant l'installation des paquets.
-- Peut être du à l'indisponibilité d'une source, c'est momentané, réessayé plus tard.
-- Ou du au changement de nom des paquets (version). Je vous rappelle que ce script est prévu pour Debian 8 et Ubuntu 16. Les listes de paquets à installer sont centralisés au début du script, vous pouvez les modifier à vos risques et périls.
+## An error occurred while installing packages.
+- May be due to the unavailability of a source, it is momentary, re-tried later.
+- Or from the package name change (version). I remind you that this script is intended for Debian 8 and Ubuntu 16. The lists of packages to install are centralized at the beginning of the script, you can modify them at your own risk.
 
+1. In another console, check the name of the packages involved with    
+  - `sudo aptitude search <partial name of the package('php' for 'php7.0-dev' by exemple)>`  
+  - add `| grep ^i` for list installed packages  
+To find the correct names. _For this search use aptitude and not apt_
+2. Install them manually with `sudo apt-get install <correct names>`  
+3. If this doesn't work check your repository sources on the net.
 
-1. Dans une autre console, vérifier le nom des paquets en cause avec  
-`sudo aptitude search <nom partiel du paquet('php' pour 'php7.0-dev' par exemple)> [| grep ^i pour les paquets installés] `  
-pour trouver les noms correctes. _Pour cette recherche utiliser aptitude et non apt_
-2. Les installer manuellement avec `sudo apt-get install <nom correcte du paquet>`  
-3. Si cela ne fonctionne pas vérifier vos sources de repository sur le net.
+## There is a issue with apache or php!!!
 
-
-## Il y a un problème avec apache ou php !!!
-Les pages web de test d'Apache et php sont vérifiés par le script.  
-Le message d'erreur vous signalant que ces pages ne s'affichent pas correctement, vous indique quelle page est fautive.    
-1. Apache : Une page test est déposée à l'installation d'apache, vérifier quelle existe  
-`http://nomdedomaine ou IP`  
-Si rien ne s'affiche le problème est trop vaste pour être traité ici [Qwant](https://www.qwant.com/) et les forums sont vos amis.  
-Vous pouvez commencer par réinstaller manuellement les paquets, vérifier qu'il n'y a pas de messages d'erreur avec :  
+The Apache and php test web pages are checked by the script. The error message telling you that these pages do not display correctly, and tells you which page is at fault.    
+1. Apache: A test page was written to the apache installation, verify that it exists:  
+   - `http://nomdedomaine ou IP`  
+   - If dosen't exist the problem is too large to be treated here [Qwant] (https://www.qwant.com/) and forums are your friends.   
+   - You can start by manually reinstalling the packages, checking that there are no error messages with:  
 `sudo apt-get update`  
 `sudo apt-get install apache2 apache2-utils libapache2-mod-php5`    
-2. php :  
-Si la page test de php a été effacée, vous pouvez la recréer avec :  
-`sudo echo "<?php phpinfo(); ?>" >/var/www/html/info.php`  
-`http://nomdedomaine/info.php ou IP/info.php`  
-Commencez par réinstaller manuellement les paquets, vérifier qu'il n'y a pas de messages d'erreur avec :   
-`sudo apt-get update`   
-`sudo apt-get install php5 php5-cli php5-dev php5-fpm php5-curl php5-geoip php5-mcrypt php5-xmlrpc`  _Debian_  
-`sudo apt-get install php7.0 php7.0-cli php7.0-dev php7.0-fpm php7.0-curl php-geoip php7.0-mcrypt php7.0-xmlrpc`  _Ubuntu_  
-Effacer _info.php_ après utilisation par sécurité  
-`sudo rm /var/www/html/info.php`  
+2. php: A test page was written to the apache installation, verify that it exists:  
+  - `http://nomdedomaine/info.php ou IP/info.php`  
+  - If the php test page has been deleted, you can recreate it with:   
+  `sudo echo "<?php phpinfo(); ?>" >/var/www/html/info.php`  
+  `http://nomdedomaine/info.php ou IP/info.php`  
+  - Begin by manually reinstalling the packages, checking that there are no error messages with:  
+  `sudo apt-get update`   
+  `sudo apt-get install php5 php5-cli php5-dev php5-fpm php5-curl php5-geoip php5-mcrypt php5-xmlrpc`  _Debian_  
+  `sudo apt-get install php7.0 php7.0-cli php7.0-dev php7.0-fpm php7.0-curl php-geoip php7.0-mcrypt php7.0-xmlrpc`  _Ubuntu_  
+  - Delete _info.php_ after use for security    
+  `sudo rm /var/www/html/info.php`  
 
 
-## Il y a un problème avec rtorrent !!!
-* `ps aux | grep rtorrent`  
-devrait vous donner 3 processus en mono-utilisateur, qui doivent ressembler à :  
-`....Ss   14:22   0:00 SCREEN -fn -dmS rtd nice -19 rtorrent`  _le processus screen_   
-`....SNsl+ 14:22   0:00 rtorrent`  _le processus rtorrent_   
-`....S+   14:25   0:00 grep --color=auto rtorrent`  _le processus du grep que vous venez de faire ;)_   
-* Vérifier que rtorrent est bien installé  
-`pgrep rtorrent` doit vous donner un id de processus.  
-Si pas de processus rtorrent, essayez de le lancer manuellement :   
-`rtorrent`   
-Pour sortir de rtorrent 'Ctrl-q'  
-Si rtorrent ne se lance pas ... il est mal installer, l'installer manuellement, voir le dernier point de ce chapitre.
+## There is a issue with rtorrent !!!
+`ps aux | grep rtorrent`  
+With single-user should give you 3 processes look like:  
+`....Ss   14:22   0:00 SCREEN -fn -dmS rtd nice -19 rtorrent`  _screen process_   
+`....SNsl+ 14:22   0:00 rtorrent`  _rtorrent process_   
+`....S+   14:25   0:00 grep --color=auto rtorrent`  _grep process that you just run ;)_   
 
-* Si rtorrent fonctionne manuellement, tester avec screen   
-`screen -v`  
-`su -l <nom utilisateur> -c 'screen -fn -dmS rtd nice -19 rtorrent`   
-puis `pgrep rtorrent`  
-* Si vous avez enfin un processus, c'est au niveau des fichiers gérant le daemon qu'est le problème :   
-`service rtorrentd restart` vérifiez avec pgrep  
-en cas de problème avec restart  
-`journalctl -xn`  
-vous donnera de précieuses informations.  
-Tenter votre chance avec un reboot, le daemon devrait fonctionner, vérifiez avec pgrep  
-* Si rien ne vas :-1: Vérifiez les fichiers ad hoc dans /etc :  
-*/etc/init/rtorrent.conf* vérifier sa présence, qu'il est bien en `rwxrwxr-x  
-root:root` et que son contenu est ok par rapport au fichier accompagnant le script.  
-idem avec */etc/init.d/rtorrentd.s*  
-idem avec */home/<votre nom d'user>/.rtorrent.rc*  
-vérifier également la présence des liens symboliques dans les répertoires `/etc/rc6d rc5.d et rc4.d`  
-Après ttes modif sur ces fichiers recharger la config avec   
+If you do not have this, check that rtorrent is installed:
+- `pgrep rtorrent` must give you a process id.  
+- If no process are running, try running rtorrent manually:   
+  - `rtorrent`   
+  - Quit rtorrent with: 'Ctrl-q'  
+- If rtorrent does not launch ... it is improperly installed, install manually, see the last point of this page.
+- If rtorrent runs manually, test with screen   
+  - `screen -v`  
+  - `su -l <user name> -c 'screen -fn -dmS rtd nice -19 rtorrent`   
+  - `pgrep rtorrent`  
+- If you finally have a process, it is with the files managing the daemon that is the problem:  
+  - `service rtorrentd restart` Check with pgrep  
+  In case of problem with restart:  
+    - `journalctl -xn` Will give you valuable information.  
+    - Or try your luck with a reboot, the daemon should work, check with pgrep.  
+- If nothing goes :-1: Check the ad hoc files in / etc:    
+  - */etc/init/rtorrent.conf*
+    - Verify its presence, and it is  `rwxrwxr-x root:root`  
+    - and that its content is ok / the file accompanying the script.  
+  - idem with */etc/init.d/rtorrentd.s*  
+  - idem with */home/< your user name>/.rtorrent.rc*  
+  - Check also the presence of symbolic links in directories  
+`/etc/rc6d rc5.d and rc4.d`  
+  - After any modifications on these files reload the config with:  
 `systemctl daemon-reload`  
-et `service rtorrentd restart` vérifiez avec pgrep  
-* Si rien de rien fonctionne :-1: :-1:  réinstaller manuellement avec :  
-`sudo apt-get install xmlrpc-api-utils libtorrent14 rtorrent` pour debian  
-`sudo apt-get install xmlrpc-api-utils libtorrent19 rtorrent` pour ubuntu  
-et gardez un œil attentif sur les erreurs à l'installation.
+`service rtorrentd restart` check with pgrep  
+- If nothing works :-1::-1: reinstall manually with:    
+`sudo apt-get install xmlrpc-api-utils libtorrent14 rtorrent` debian  
+`sudo apt-get install xmlrpc-api-utils libtorrent19 rtorrent` ubuntu  
+and be careful to errors at installation.
 
 
-## Problème durant la sécurisation SSH
-- Consultez journalctl :  
+## There is a issue with SSH security
+- See journalctl:  
 `sudo journalctl -xe`  
-Tout ce passe dans le fichier `/etc/ssh/sshd_config` **Le vérifiez avant de couper la connexion ssh.**  
-Paramètres modifiés :  
-`port <port choisi>`  
- `AllowUsers <nom utilisateur>`  
- `PermitRootLogin <yes|no>`  
+- All this happens in the file `/etc/ssh/sshd_config`  
+**Check this before cutting the ssh connection.**  
+- In this file, changed parameters:  
+`port <Selected port>`  
+ `AllowUsers <user name>`  
+ `PermitRootLogin no`  
 
-- La configuration de départ est :  
+ - La configuration de départ est :  
 `port 22`  
-~~`AllowUsers <nom utilisateur>`~~  
+~~`AllowUsers <user name>`~~  
 `PermitRootLogin yes`  
-- Après correction  
+  - Après correction  
 `sudo service ssh restart`  
 `service ssh status`  
-**NE PAS REBOOTER, NE PAS COUPER votre connection SSH**	 avant d'avoir vérifié ce fichier. Vous ne pourriez plus accéder à votre serveur en ssh.  
-**La config de départ se trouve dans 'sshd_config.dist'** à copier dans sshd_config si le problème n'est pas résolu.
+if nok  
+`sudo journalctl -xe`
 
-## Vous n'avez pas de caractères accentués
+**DO NOT REBOOT, DO NOT CUT your SSH connection**	 before having status ok. You could no longer access your server in ssh.    
+**The original config is located in sshd_config.dist** use it if there is still an error. Copying it to sshd_config with `cp`.
 
-Si, avant d'utiliser le script, les caractères accentués sont remplacés par des espaces ou des caractères spéciaux, vous avez un problème de localisation.  
-Par exemple avec un  
+## You do not have accented characters
+
+If before using the script, the accented characters are replaced by spaces or special characters, you have a location problem.  
+For example, with:  
 `apt-get update && apt-get upgrade`  
-vous obtiendrez ce type de message :  
+You will get this type of message:  
 `erreurs :	LANGUAGE = (unset),`  
 `LC_ALL = (unset),`  
 `LANG = "fr_FR.UTF-8"`   
 
-Le script se charge de compléter la localisation.  
-Ouf !
+The script completes the localization.  
+It's better like that ! 
