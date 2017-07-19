@@ -1,28 +1,25 @@
-Avec le script **HiwsT-util** il est possible d'activer facilement iptables avec les ports nécessaires à ssh, sftp, rutorrent et Webmin ouverts.
+With **HiwsT-util.sh** it's possible to easily activate iptables with open ports to ssh, sftp, rutorrent and Webmin.
 
-:warning: **__Activer le firewall avant d'installer openVpn__**
-
-Il se trouve dans /home/utilisaterur/HiwsT Le lancer en sudo  
-`sudo HiwsT-util.sh`
+:warning: **__Activate the firewall before installing openVpn__**
 
 ## UFW
 _Uncomplicated FireWall_
 
-UFW est un nouvel outil de configuration simplifié en ligne de commande de Netfilter, qui donne une alternative à l'outil iptables _(ubuntu.fr)_
+Developed to ease iptables firewall configuration, ufw provides a user-friendly way to create an IPv4 or IPv6 host-based firewall.  _(ubuntu.com)_
 
-Pour toutes infos voir  
-[Article sur debian facile](https://debian-facile.org/doc:systeme:ufw)  
-[et ubuntu.fr](https://doc.ubuntu-fr.org/ufw)  
-sans oublier `man ufw`   
-[Un peu de théorie](https://inetdoc.net/guides/iptables-tutorial/tcpiprepetition.html)
+For more information see:  
+[Debian wiki](https://wiki.debian.org/Uncomplicated%20Firewall%20%28ufw%29)  
+[and help ubuntu](https://help.ubuntu.com/community/UFW)  
+Without forgetting `man ufw`   
+[Theoretical introduction (in french)](https://inetdoc.net/guides/iptables-tutorial/tcpiprepetition.html)
 
-### Astuces
+### Tips
 
-Pour voir les services **actifs** sur votre machine :  
+To see **active** services on your server:  
 `sudo service --status-all`  
-Pour voir tous les services disponibles :  
+To see all services available:  
 `less /etc/services`  
-_Ce sont les services avec leurs ports théoriques. Par exemple 22 pour ssh_  
+_These are the services with their theoretical ports. For example, 22 for ssh _  
 
-![copie d'écran](http://img15.hostingpics.net/pics/329724firewall.png)  
-![copie d'écran](http://img15.hostingpics.net/pics/172443firewall2.png)
+![screenshot](http://img15.hostingpics.net/pics/329724firewall.png)  
+![screenshot](http://img15.hostingpics.net/pics/172443firewall2.png)

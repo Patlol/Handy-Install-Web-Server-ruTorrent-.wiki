@@ -1,23 +1,24 @@
-Avec le script  __HiwsT-util__  il est possible de créer des utilisateurs ruTorrent supplémentaires.
+With __HiwsT-util.sh__ it's possible to create additional ruTorrent users.
 
-Il se trouve dans `/home/<utilisaterur>/HiwsT` Le lancer en `sudo`  
-`sudo HiwsT-util.sh`
+It's located in `/home/<user>/HiwsT`.  
+Run with sudo: `sudo HiwsT-util.sh`
 
-### Fonctionnalités
-- Saisie du nom utilisateur
-- Vérifie que ce nom n'est pas déjà utilisé
-- Saisie du mot de passe
-- Création d'un utilisateur linux sous ce nom et mot de passe
-- Création d'un utilisateur ruTorrent, son répertoire et sa config
-  - Création des répertoires de téléchargement
-  - Sécurise ruTorrent
-- Modification de la config du daemon rtorrent pour que chaque utilisateur est son processus
-- Sécurise la connexion sftp. interdit la connexion ssh
+### Features
+- Input a user name.
+- Verifies that the name is not already used.
+- Enter the password.
+- Creation a Linux user with this name and password.
+- Creating a ruTorrent user, its directory and config.
+  - Creation download directories.
+  - Secures RuTorrent.
+- Changing the rtorrent daemon config so that each user is its process.
+- Secures the sftp connection. Bans ssh connection.
 
-### Carractéristiques des utilisateurs supplémentaires
-Il faut voir le premier utilisateur créé à l'installation avec `HiwsT.sh` comme un "administrateur".
-Il est le seul à avoir un accès ssh, le seul à pouvoir naviguer dans tous les répertoires avec sftp et le seul à pouvoir utiliser `sudo`
+### Characteristics of additional users
+You must see the first user created with 'HiwsT.sh' as an administrator.  
+It is the only one to have ssh access, the only one to be able to navigate in all the directories with sftp and the only one to be able to use `sudo`
 
-Les autres utilisateurs ont leurs répertoires de téléchargement propre et n'ont pas accès aux autres.
-Ils ont évidemment leur propre interface ruTorrent, qu'ils peuvent paramétrer.
-Ils n'ont pas d'accès ssh. Ils ont un accès sftp restreint à leur /home
+Other users have their own download directories and do not have access to others.  
+They obviously have their own interface ruTorrent, which they can set.  
+They do not have ssh access.  
+They have a limited sftp access to their /home  
