@@ -18,7 +18,7 @@ On HiwsT-util.sh. __After activating the firewall,__ choose _'Install/uninstall 
   * Server setup
   * Add iptables rules. It provides a client configuration file placed in the ad hoc user directory.
   * If necessary, think to copy it to the user's directory so that the user can retrieve it by sftp.
-- To following passages the script offer you  
+- To following pass the script offer you  
   * To remove an existing certificate, prohibiting the use of VPN for this user.  
   * Add a certificate: new user.
   * Uninstall OpenVPN
