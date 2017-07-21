@@ -5,8 +5,8 @@
 ### VPN installed with the Angristan's script (MIT  License),
 ##### With his kind permission. thanks to him.
 
-Repository github: https://github.com/Angristan/OpenVPN-install  
-Angristan blog: https://angristan.fr/installer-facilement-serveur-openvpn-debian-ubuntu-centos/
+Github repository: https://github.com/Angristan/OpenVPN-install  
+Angristan's blog: https://angristan.fr/installer-facilement-serveur-openvpn-debian-ubuntu-centos/
 
 
 Excellent script focused on security, allowing a issue-free installation on servers Debian, Ubuntu, CentOS et Arch Linux.
