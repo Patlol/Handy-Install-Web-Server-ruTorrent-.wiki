@@ -1,21 +1,21 @@
-* [x] rendre optionnel la sécurisation de ssh
-* [x] dans ce cas choisir son port
-* [x] ruTorrent en multi-utilisateur  
-* [x] cakebox en multi-utilisateur
-* [x] fonctionnalité supplémentaires à HiwsT-util
-* [x] installation au choix d'apache ou nginx
-* [X] installer en option ~~une dropbox like (si demande) encore mieux cozycloud/~~owncloud (multiutilisateur lui aussi)
-* [x] proposer un pare-feu
-* [x] installer un vpn
-* [x]  i/f utilisateur avec dialog
-* [X] installer un cloud perso (ownCloud)
-* [ ] :warning: trouver une solution de streaming vidéo
-* [ ] pour le cas ou ce n'est pas installé d'origine installer un serveur ftp (quel est l'hébergeur qui balance des distribs sans ftp ?)
-* [ ] ~~quotas pour le multi-utilisateur ?~~ _pas possible sur vps_
-* [ ] serveur mail / webmail
-* [X] ~~~localiser le script _si vous connaissez un moyen simple de localiser un script bash faite moi signe ..._~~  
-si non, arf ! je mets tout en anglais :-1: :-1: :-1: vu mon anglais ...
-* [ ] recherche d'un traducteur bénévole pour **corriger** la tâche précédente :1st_place_medal:
-* [ ] ajouter des options de mise à jour des applications installées
+* [x] Make optional the securing of ssh
+* [x] In this case choose his port
+* [x] RuTorrent multiuser  
+* [x] cakebox multiuser
+* [x] Add additional functionality with HiwsT-util
+* [x] choice between apache and nginx
+* [x] Install optional ~~a dropbox like~~ owncloud (multiuser too)
+* [x] iptables rules
+* [x] Install a vpn
+* [x] 'GUI' with dialog
+* [x] Install a private cloud (ownCloud)
+* [ ] :warning: Find a video streaming solution (on owncloud)
+* [ ] For the case where it's not installed originally install an ftp server (what is the host that distributes linux without ftp?)
+* [ ] ~~Quotas for multi-user?~~ _not possible on vps_
+* [ ] Mail server / app webmail
+* [x] Locate the script
+* [ ] _if you know a simple way to locate a script bash give me! ;)_
+* [x] Search for a volunteer translator to **correct** previous task :1st_place_medal:
+* [ ] Add options for updating installed applications
 
-Pour toute demande poster dans issues
+For any request post in issues
