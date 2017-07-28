@@ -19,7 +19,7 @@ To see **active** services on your server:
 `sudo service --status-all`  
 To see all services available:  
 `less /etc/services`  
-_These are the services with their theoretical ports. For example, 22 for ssh _  
+_These are the services with their theoretical ports. For example, 22 for ssh_  
 
 ![screenshot](http://img15.hostingpics.net/pics/329724firewall.png)  
 ![screenshot](http://img15.hostingpics.net/pics/172443firewall2.png)
