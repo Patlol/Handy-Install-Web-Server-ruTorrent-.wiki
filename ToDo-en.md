@@ -20,4 +20,5 @@
 * [ ] Add iptables rules for openvpn if firewall is enabled after the openvpn install   
 * [ ] owncloud users in users list
 
-For any request post in issues
+For any request post in issues  
+Contributors welcome !￼ ￼ ￼
