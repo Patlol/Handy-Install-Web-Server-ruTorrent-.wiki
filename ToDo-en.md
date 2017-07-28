@@ -16,7 +16,8 @@
 * [x] Locate the script
 * [ ] _if you know a simple way to locate a script bash give me! ;)_
 * [x] Search for a volunteer translator to **correct** previous task :1st_place_medal:
-* [ ] Add options for updating installed applications
-￼* [ ] Add iptables rules for openvpn if firewall is enable after the openvpn install
+* [ ] Add options for updating installed applications  
+* [ ] Add iptables rules for openvpn if firewall is enabled after the openvpn install   
 * [ ] owncloud users in users list
+
 For any request post in issues
