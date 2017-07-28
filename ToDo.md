@@ -18,6 +18,7 @@
 si non, arf ! je mets tout en anglais :-1: :-1: :-1: vu mon anglais ...
 * [ ] ~~recherche d'un traducteur bénévole pour la tâche précédente~~
 * [ ] ajout des règles iptables pour openvpn si firewall activé après l'install de openvpn
-* [ ] utilisateurs owncloud dans liste des utilisateurs
+* [ ] utilisateurs owncloud dans liste des utilisateurs  
+
 Pour toute demande poster dans issues  
 Contributions bienvenues ! :1st_place_medal: :1st_place_medal: :1st_place_medal:
