@@ -17,7 +17,6 @@
 * [X] localiser le script 
 si non, arf ! je mets tout en anglais :-1: :-1: :-1: vu mon anglais ...
 * [ ] ~~recherche d'un traducteur bénévole pour la tâche précédente~~
-* [ ] Ajout d'une option pour update les app. installées
 * [ ] ajout des règles iptables pour openvpn si firewall activé après l'install de openvpn
 * [X] utilisateurs owncloud dans liste des utilisateurs  
 
