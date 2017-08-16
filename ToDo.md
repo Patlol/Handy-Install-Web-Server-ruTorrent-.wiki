@@ -4,7 +4,7 @@
 * [x] cakebox en multi-utilisateur
 * [x] fonctionnalité supplémentaires à HiwsT-util
 * [x] installation au choix d'apache ou nginx
-* [X] installer en option ~~une dropbox like (si demande) encore mieux cozycloud/~~owncloud (multiutilisateur lui aussi)
+* [X] installer en option ~~une dropbox like (si demande) encore mieux cozycloud~~ owncloud (multiutilisateur lui aussi)
 * [x] proposer un pare-feu
 * [x] installer un vpn
 * [x]  i/f utilisateur avec dialog

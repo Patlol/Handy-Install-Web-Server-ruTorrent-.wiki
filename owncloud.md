@@ -4,7 +4,7 @@
 
 [![copie d'écran ownCloud](png/serverwebui.png)](https://owncloud.org/)  
 
-####  Particularité de l'installation de ownCloud avec Hiwst-util :  
+###  Particularité de l'installation de ownCloud avec Hiwst-util :  
 L'ID et le mot de passe de l'utilisateur administrateur de ownCloud est celui de l'utilisateur Linux principal.  
 1- Dans un premier temps vous choisissez :
 - le nom et mot de passe de l'administrateur mysql de la BdD d'ownCloud, par sécurité différent de l'administrateur root de mysql.
