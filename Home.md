@@ -33,6 +33,10 @@ Nombreux modules.
 
 OpenVPN permet à des pairs de s'authentifier entre eux à l'aide d'une clé privée partagée à l'avance, de certificats électroniques ou de couples de noms d'utilisateur/mot de passe. Il utilise de manière intensive la bibliothèque d'authentification OpenSSL ainsi que divers protocoles tel que SSLv3/TLSv1. Il offre de nombreuses fonctions de sécurité et de contrôle particulièrement bien exploitées par le script de [Angristan](https://github.com/Angristan/OpenVPN-install) que j'utilise ici.
 
+### ownCloud [(site)](https://owncloud.org/)
+
+ownCloud est un software open source de synchronisation et de partage de fichiers, pour des utilisations individuelles à des utilisations professionnelles avec *ownCloud provides Subscription*. OwnCloud fournit une solution de synchronisation et de partage de fichiers sécurisée, et conforme avec le(s) serveur(s) que vous contrôlez.
+
 ### HiwsT-util.sh permet de rajouter des utilisateurs à ruTorrent et openVpn et plein d'autres choses !!!
 
 Tout cela paraîtra plus facile après avoir lu les pages suivantes en particulier les [Tips](Tips).  
