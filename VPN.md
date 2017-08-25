@@ -20,7 +20,8 @@ Sur __HiwsT-util.sh après avoir activé le firewall,__ choisir _'Installer/déi
   * installe OpenVPN,
   * crée  certificat et clés pour un utilisateur,
   * configure le serveur
-  * et ajoute des règles iptables. Il vous fourni un fichier de paramétrage client placé dans le répertoire de l'utilisateur exécutant le script.  
+  * ajoute des règles iptables. 
+  * vous fourni un fichier de paramétrage client placé dans le répertoire de l'utilisateur exécutant le script.  
   * Penser à le copier dans le répertoire de l'utilisateur que celui-ci puisse le récupérer en local.  
 - Si vous refaite tourner le script il vous proposera  
   * de supprimer un certificat existant, interdisant l'utilisation du VPN pour cet utilisateur  
