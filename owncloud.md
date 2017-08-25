@@ -9,7 +9,7 @@ L'ID et le mot de passe de l'utilisateur administrateur de ownCloud est celui de
 1- Dans un premier temps vous choisissez :
 - le nom et mot de passe de l'administrateur mysql de la BdD d'ownCloud, par sécurité différent de l'administrateur root de mysql.
 - la taille maximal de fichiers téléchargeables dans votre répertoire data d'ownCloud (suivant la place disponible).
-- la localisation de votre fichier data (suivant l'organisation des partitions de votre serveur).
+- la localisation de votre répertoire data (suivant l'organisation des partitions de votre serveur).
 - l'activation de l'application *External storage suport* permettant d'intégrer votre répertoire *downloads* de *rutorrent* dans le repertoire data de ownCloud.
 - l'installation de l'application *audioplayer*  
 **Consulter l'aide du formulaire de saisie**  
