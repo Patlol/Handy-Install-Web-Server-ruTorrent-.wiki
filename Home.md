@@ -17,6 +17,7 @@ En option :
 * En fin de script récapituler tous les accès serveur, identifiants et mots de passe et les sauvegarder dans un fichier.
 * Installer OpenVPN ( HiwsT-util).
 * Installer ownCloud ( HiwsT-util).
+* Installer phpMyAdmin
 * Ajouter des utilisateurs et bien d'autres choses ( HiwsT-util).
 
 ### ruTorrent  [(site)](https://github.com/Novik/ruTorrent)
@@ -36,6 +37,10 @@ OpenVPN permet à des pairs de s'authentifier entre eux à l'aide d'une clé pri
 ### ownCloud [(site)](https://owncloud.org/)
 
 ownCloud est un software open source de synchronisation et de partage de fichiers, pour des utilisations individuelles à des utilisations professionnelles avec *ownCloud provides Subscription*. OwnCloud fournit une solution de synchronisation et de partage de fichiers sécurisée, et conforme avec le(s) serveur(s) que vous contrôlez.
+
+### phpMyAdmin [(site)](https://www.phpmyadmin.net/)
+
+PhpMyAdmin est un logiciel gratuit écrit en PHP, destiné à gérer l'administration de MySQL avec un WebUI. PhpMyAdmin prend en charge une large gamme d'opérations sur MySQL et MariaDB. Les opérations fréquemment utilisées (gestion des bases de données, des tableaux, des colonnes, des relations, des index, des utilisateurs, des autorisations, etc.) peuvent être effectuées via l'interface utilisateur.
 
 ### HiwsT-util.sh permet de rajouter des utilisateurs à ruTorrent et openVpn et plein d'autres choses !!!
 

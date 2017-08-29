@@ -38,6 +38,10 @@ It offers many security and control functions that are particularly well exploit
 
 ownCloud is open source file sync and share software for everyone from individuals operating the free ownCloud Server edition, to large enterprises and service providers operating the ownCloud Enterprise Subscription. ownCloud provides a safe, secure, and compliant file synchronization and sharing solution on servers that you control.
 
+### phpMyAdmin [(site)](https://www.phpmyadmin.net/)
+
+phpMyAdmin is a free software tool written in PHP, intended to handle the administration of MySQL over the Web. phpMyAdmin supports a wide range of operations on MySQL and MariaDB. Frequently used operations (managing databases, tables, columns, relations, indexes, users, permissions, etc) can be performed via the user interface.
+
 ### HiwsT-util.sh allows to add users to ruTorrent and openVpn and many other things !!!
 
 All this will appear easier after reading the following pages especially the [Tips](Tips-en).
