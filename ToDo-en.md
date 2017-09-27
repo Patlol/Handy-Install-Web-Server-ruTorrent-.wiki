@@ -20,7 +20,7 @@
 * [ ] Add iptables rules for openvpn if firewall is enabled after the openvpn install   
 * [X] owncloud users in users list
 * [ ] Add Debian 9
-* [ ] Update to owncloud 10.0.2
+* [ ] Update to owncloud 10.0.2
 
 For any request post in issues  
 Contributors welcome !￼ ￼ ￼
