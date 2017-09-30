@@ -21,6 +21,7 @@
 * [X] owncloud users in users list
 * [X] Add Debian 9
 * [X] Update to owncloud 10.0.2
+* [ ] Adaptation for domain name
 
 For any request post in issues  
 Contributors welcome !￼ ￼ ￼
