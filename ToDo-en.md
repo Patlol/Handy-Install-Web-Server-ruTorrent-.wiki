@@ -18,9 +18,9 @@
 * [x] Search for a volunteer translator to **correct** previous task :1st_place_medal:
 * [ ] Add options for updating installed applications  
 * [ ] Add iptables rules for openvpn if firewall is enabled after the openvpn install   
-* [X] owncloud users in users list
-* [X] Add Debian 9
-* [X] Update to owncloud 10.0.2
+* [x] owncloud users in users list
+* [x] Add Debian 9
+* [x] Update to owncloud 10.0.2
 * [ ] Adaptation for domain name
 
 For any request post in issues  
