@@ -21,7 +21,7 @@
 * [x] owncloud users in users list
 * [x] Add Debian 9
 * [x] Update to owncloud 10.0.2
-* [ ] Adaptation for domain name
+* [ ] Adaptation for domain name and let'sEncrypt
 
 For any request post in issues  
 Contributors welcome !￼ ￼ ￼

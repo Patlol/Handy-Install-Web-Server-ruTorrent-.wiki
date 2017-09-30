@@ -21,7 +21,7 @@ si non, arf ! je mets tout en anglais :-1: :-1: :-1: vu mon anglais ...
 * [x] utilisateurs owncloud dans liste des utilisateurs
 * [x] ajout de Debian 9
 * [x] update sur ownCloud 10.0.2
-* [ ] Adaptation à un nom de domaine
+* [ ] Adaptation à un nom de domaine et let'sEncrypt
 
 Pour toute demande poster dans issues  
 Contributions bienvenues ! :1st_place_medal: :1st_place_medal: :1st_place_medal:
