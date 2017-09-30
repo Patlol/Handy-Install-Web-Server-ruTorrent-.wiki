@@ -14,13 +14,13 @@
 * [ ] pour le cas ou ce n'est pas installé d'origine installer un serveur ftp (quel est l'hébergeur qui balance des distribs sans ftp ?)
 * [ ] ~~quotas pour le multi-utilisateur ?~~ _pas possible sur vps : pas de partition_
 * [ ] serveur mail / webmail
-* [X] localiser le script 
+* [X] localiser le script
 si non, arf ! je mets tout en anglais :-1: :-1: :-1: vu mon anglais ...
 * [ ] ~~recherche d'un traducteur bénévole pour la tâche précédente~~
 * [ ] ajout des règles iptables pour openvpn si firewall activé après l'install de openvpn
 * [X] utilisateurs owncloud dans liste des utilisateurs
-* [ ] ajout de Debian 9
-* [ ] update sur ownCloud 10.0.2
+* [X] ajout de Debian 9
+* [X] update sur ownCloud 10.0.2
 
 Pour toute demande poster dans issues  
 Contributions bienvenues ! :1st_place_medal: :1st_place_medal: :1st_place_medal:

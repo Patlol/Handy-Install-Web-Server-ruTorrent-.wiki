@@ -1,7 +1,7 @@
 # Bienvenu
 ## sur le wiki d'Handy-Install-Web-Server-ruTorrent !
 
-Sur un serveur neuf type kimsufi ou vps d'OVH en Debian 8.x ou Ubuntu 16.x ce script permet de :
+Sur un serveur neuf type kimsufi ou vps d'OVH en Debian 8.x, 9.x ou Ubuntu 16.x ce script permet de :
 * Vérifier la distribution et version de l'OS.
 * Créer un utilisateur linux spécifique.
 * Vérifier qu'aucun serveur http n'est installer.

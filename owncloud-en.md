@@ -17,7 +17,7 @@ The ownCloud admin user ID and password is same that the main Linux user.
 
 2- Making ownCloud Faster Through APCu + Redis php Caching.  
 3- Install Postfix and mailutils.  
-4- Establishment of a mechanism based on *iwatch* to automatically update the audioplayer catalog each file change in the data directory (and ruTorrent downloads files if *files_external* on).
+4- Establishment of a mechanism based on *iwatch* to automatically update the audioplayer catalog each file change in the data directory (and ruTorrent downloads files if *files_external* on). You will nevertheless need to refresh the web page with F5.
 
 ### ownCloud: your self-hosted file sync and share solution.
 

@@ -1,4 +1,4 @@
-# OwnCloud: Un lieu sûre pour toutes vos données
+# OwnCloud 10.0.2: Un lieu sûre pour toutes vos données
 
 ### Accédez et partagez vos fichiers, calendriers, contacts, mail et plus encore à partir de n'importe quel appareil, selon vos besoins.
 
@@ -16,7 +16,7 @@ L'ID et le mot de passe de l'utilisateur administrateur de ownCloud est celui de
 
 2- Rendre ownCloud plus rapide avec le cache php APCu + Redis  
 3- Installation de Postfix and mailutils.  
-4- Mise en place d'un méchanisme basé sur *iwatch* permettant de mettre à jour automatiquement le catalogue de audioplayer à chaque modification de fichier dans le répertoire data (et downloads si *files_external* activé).
+4- Mise en place d'un méchanisme basé sur *iwatch* permettant de mettre à jour automatiquement le catalogue de audioplayer à chaque modification de fichier dans le répertoire data (et downloads si *files_external* activé). Il vous faudra néanmoins rafréchir la page web avec F5.
 
 ### ownCloud: votre solution de synchronisation et de partage auto-hébergée.
 

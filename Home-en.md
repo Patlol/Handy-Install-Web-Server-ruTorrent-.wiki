@@ -1,7 +1,7 @@
 # Welcome
 ## on Handy-Install-Web-Server-ruTorrent wiki!
 
-On fresh server as OVH kimsufi or vps with Debian 8.x or Ubuntu 16.x This script allows:
+On fresh server as OVH kimsufi or vps with Debian 8.x, 9.x or Ubuntu 16.x This script allows:
 * Check distribution and OS version.
 * Create a specific linux user.
 * Check if http server is installed.
