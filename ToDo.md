@@ -17,11 +17,12 @@
 * [x] localiser le script
 si non, arf ! je mets tout en anglais :-1: :-1: :-1: vu mon anglais ...
 * [ ] ~~recherche d'un traducteur bénévole pour la tâche précédente~~
-* [ ] ajout des règles iptables pour openvpn si firewall activé après l'install de openvpn
+* [x] ~~ajout des règles iptables pour openvpn si firewall activé après l'install de openvpn~~  
+* [x] passage obligé par le firewall avant d'installer openvpn
 * [x] utilisateurs owncloud dans liste des utilisateurs
 * [x] ajout de Debian 9
 * [x] update sur ownCloud 10.0.2
-* [ ] Adaptation à un nom de domaine et let'sEncrypt
+* [x] Adaptation à un nom de domaine et let'sEncrypt
 
 Pour toute demande poster dans issues  
 Contributions bienvenues ! :1st_place_medal: :1st_place_medal: :1st_place_medal:
