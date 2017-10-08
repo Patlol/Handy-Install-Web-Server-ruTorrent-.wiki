@@ -15,9 +15,10 @@
 * [ ] Mail server / app webmail
 * [x] Locate the script
 * [ ] _if you know a simple way to locate a script bash give me! ;)_
-* [x] Search for a volunteer translator to **correct** previous task :1st_place_medal:
+* [ ] Search for a volunteer translator to **correct** previous task :1st_place_medal:
 * [ ] Add options for updating installed applications  
-* [ ] Add iptables rules for openvpn if firewall is enabled after the openvpn install   
+* [ ] ~~Add iptables rules for openvpn if firewall is enabled after the openvpn install~~
+* [x] Forced firewall before installing openvpn
 * [x] owncloud users in users list
 * [x] Add Debian 9
 * [x] Update to owncloud 10.0.2
