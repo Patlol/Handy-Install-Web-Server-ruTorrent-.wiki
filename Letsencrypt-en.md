@@ -28,7 +28,7 @@ It is assumed that you want to use "your-domain.xxx" and "www.your-domain.xxx" i
 ## Après le dépoiement du certificat
 
 - You will no longer block your browser as the connection is not safe.
-- You will have a beautiful green padlock in Icon ;)
+- You will have a nice green padlock in Icon ;)
 - A really safer connection!
 
 The lifetime of the certificate is 90 days, a cron job is installed to renew it every 60 days automatically.  
