@@ -13,14 +13,14 @@ Certbot is an easy-to-use automatic client that fetches and deploys SSL/TLS cert
 - A valid email address for receive messages from letsencrypt regarding the renewal of your certificate.
 - Have installed the server with HiwsT
 
-It is assumed that you want to use your-domain.xxx and www.your-domain.xxx indiscriminately: both will be certified.
+It is assumed that you want to use "your-domain.xxx" and "www.your-domain.xxx" indiscriminately: both will be certified.
 
 ## During the deployment of the certificate
 
  If an issue occurs at the execution of the script you will be notified and the parameters already modified will be returned in the previous state, allow you to accede as previously to your sites.
 
 - If webmin is installed, its server is updated to use this certificate.
-- If ownCloud is installed, your-domain.xxx and www.your-domain.xxx will be integrated into the trusted domains of the cloud.
+- If ownCloud is installed, "your-domain.xxx" and "www.your-domain.xxx" will be integrated into the trusted domains of the cloud.
 - If ownCloud is subsequently installed its trusted domains will be updated.
 - phpMyAdmin, ruTorrent will use this certificate without modification.
 - openVpn has its own certificates.  
