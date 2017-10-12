@@ -13,14 +13,14 @@ Certbot est un client automatique facile à utiliser qui récupère et déploie 
 - Une adresse mail valide ou recevoir les messages de letsencrypt concernant le renouvellement de votre certificat.
 - Avoir installé le serveur avec HiwsT
 
-On considère que vous souhaitez utiliser indistinctement votre-domaine.xxx et www.votre-domaine.xxx : les deux seront certifiées.
+On considère que vous souhaitez utiliser indistinctement "votre-domaine.xxx" et "www.votre-domaine.xxx" : les deux seront certifiées.
 
 ### Pendant le déloiement du certificat
 
 Si une erreur se produit à l'éxécution du script vous en serez averti et les paramètres déjà modifiés seront remis dans l'état précedent, vous permettent d'accéder comme précedemment à vos sites.
 
 - Si webmin est installé, son serveur est mis à jour pour utiliser ce certificat.
-- Si ownCloud est installé, votre-domaine.xxx et www.votre-domaine.xxx seront intégrés aux domaines de confiance du cloud.
+- Si ownCloud est installé, "votre-domaine.xxx" et "www.votre-domaine.xxx" seront intégrés aux domaines de confiance du cloud.
 - Si ownCloud est installé par la suite ses domaines de confiance seront mis à jour.
 - phpMyAdmin, ruTorrent utiliseront ce certificat sans modification.
 - openVpn a ses propres certificats.
