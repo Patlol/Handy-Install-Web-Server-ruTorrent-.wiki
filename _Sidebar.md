@@ -12,7 +12,11 @@
 - [To Do](ToDo)
 ***
 ![Wiki in english ](https://github.com/Patlol/Handy-Install-Web-Server-ruTorrent-/wiki/png/United-States.png)
+<<<<<<< HEAD
 - [Home](en/Home-en)
+=======
+- [Home](./en/Home-en)
+>>>>>>> 0ca46ee68a0018fd33d9af065e35a8c43e4375f1
 - [Script installation](Script-installation)
 - [Tips](Tips-en)
 - [If something goes wrong](If-something-goes-wrong)
