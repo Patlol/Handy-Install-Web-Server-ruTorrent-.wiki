@@ -15,7 +15,7 @@ Certbot est un client automatique facile à utiliser qui récupère et déploie 
 
 On considère que vous souhaitez utiliser indistinctement "votre-domaine.xxx" et "www.votre-domaine.xxx" : les deux seront certifiées.
 
-### Pendant le déloiement du certificat
+### Pendant le déploiement du certificat
 
 Si une erreur se produit à l'éxécution du script vous en serez averti et les paramètres déjà modifiés seront remis dans l'état précedent, vous permettent d'accéder comme précedemment à vos sites.
 
