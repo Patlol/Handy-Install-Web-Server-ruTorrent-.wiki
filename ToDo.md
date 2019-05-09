@@ -16,7 +16,7 @@
 * [ ] serveur mail / webmail
 * [x] localiser le script
 si non, arf ! je mets tout en anglais :-1: :-1: :-1: vu mon anglais ...
-* [ ] ~~recherche d'un traducteur bénévole pour la tâche précédente~~
+* [ ] recherche d'un traducteur bénévole pour la tâche précédente
 * [x] ~~ajout des règles iptables pour openvpn si firewall activé après l'install de openvpn~~  
 * [x] passage obligé par le firewall avant d'installer openvpn
 * [x] utilisateurs owncloud dans liste des utilisateurs
