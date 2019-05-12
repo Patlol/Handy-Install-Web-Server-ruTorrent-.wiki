@@ -5,7 +5,7 @@ Vous trouverez dans le répertoire des scripts un fichier `trace` contenant la r
 
 ## Une erreur c'est produite durant l'installation des paquets.
 - Peut être du à l'indisponibilité d'une source, c'est momentané, réessayé plus tard.
-- Ou du au changement de nom des paquets (version). Je vous rappelle que ce script est prévu pour Debian 8 et Ubuntu 16. Les listes de paquets à installer sont centralisés au début du script, vous pouvez les modifier à vos risques et périls.
+- Ou du au changement de nom des paquets (version). Je vous rappelle que ce script est prévu pour Debian 8.x, 9.x et Ubuntu 16.x. Les listes de paquets à installer sont centralisés au début du script, vous pouvez les modifier à vos risques et périls.
 
 
 1. Dans une autre console, vérifier le nom des paquets en cause avec  
