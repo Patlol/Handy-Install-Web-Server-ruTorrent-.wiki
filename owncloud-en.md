@@ -13,6 +13,7 @@ The ownCloud admin user ID and password is same that the main Linux user.
 - your ownCloud data directory location (depending on the partitions organization of your server).
 - the activation of the application *External storage support* to integrate your *ruTorrent* directory *downloads* into the data directory of ownCloud.
 - installation of the application *Audioplayer*.  
+
 **Consult the help of the input form**  
 
 2- Making ownCloud Faster Through APCu + Redis php Caching.  
