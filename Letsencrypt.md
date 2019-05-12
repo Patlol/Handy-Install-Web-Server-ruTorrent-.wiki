@@ -10,7 +10,7 @@ Certbot est un client automatique facile à utiliser qui récupère et déploie 
 ### Prérequis
 
 - Vous devez avoir un nom de domaine vous appartenant et valide c'est à dire pointant sur l'IP du serveur. (Compter 24 à 48h après la modification du DNS)
-- Une adresse mail valide ou recevoir les messages de letsencrypt concernant le renouvellement de votre certificat.
+- Une adresse mail valide où recevoir les messages de letsencrypt concernant le renouvellement de votre certificat.
 - Avoir installé le serveur avec HiwsT
 
 On considère que vous souhaitez utiliser indistinctement "votre-domaine.xxx" et "www.votre-domaine.xxx" : les deux seront certifiées.
