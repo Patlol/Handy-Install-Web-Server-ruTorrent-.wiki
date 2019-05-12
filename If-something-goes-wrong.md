@@ -4,7 +4,7 @@ First thing to do, scroll up the terminal to see if there are no error messages.
 
 ## An error occurred while installing packages.
 - May be due to the unavailability of a source, it is momentary, re-tried later.
-- Or from the package name change (version). I remind you that this script is intended for Debian 8 and Ubuntu 16. The lists of packages to install are centralized at the beginning of the script, you can modify them at your own risk.
+- Or from the package name change (version). I remind you that this script is intended for Debian 8.x, 9.x and Ubuntu 16.x. The lists of packages to install are centralized at the beginning of the script, you can modify them at your own risk.
 
 1. In another console, check the name of the packages involved with    
   - `sudo aptitude search <partial name of the package('php' for 'php7.0-dev' by exemple)>`  
