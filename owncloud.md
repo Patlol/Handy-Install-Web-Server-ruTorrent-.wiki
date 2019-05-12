@@ -12,6 +12,7 @@ L'ID et le mot de passe de l'utilisateur administrateur de ownCloud est celui de
 - la localisation de votre répertoire data (suivant l'organisation des partitions de votre serveur).
 - l'activation de l'application *External storage suport* permettant d'intégrer votre répertoire *downloads* de *rutorrent* dans le repertoire data de ownCloud.
 - l'installation de l'application *audioplayer*  
+
 **Consulter l'aide du formulaire de saisie**  
 
 2- Rendre ownCloud plus rapide avec le cache php APCu + Redis  
