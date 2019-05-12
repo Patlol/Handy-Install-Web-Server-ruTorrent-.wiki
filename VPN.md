@@ -44,7 +44,7 @@ Récupérer le fichier de configuration sur le serveur
 `scp -P<port ssh> <user>@<IP>:/home/<nom user/nom fichier>.ovpn <path/ou/vous/voulez/en/local>`  
 _P en majuscule_  
 lancer  
-`nohup sudo openvpn --config <path/ou/vous/voulez/nom fichier>.ovpn`  
+`nohup sudo openvpn --config <path/ou/vous/voulez/en/local/nom fichier>.ovpn`  
 _nohup permet de fermer le terminal sans killer le processus_   
 ### windows, Mac OSX
 Nombreux tutos disponibles  
